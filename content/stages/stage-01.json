@@ -1,0 +1,699 @@
+{
+  "stageId": 1,
+  "title": "Vùng đất Số tự nhiên",
+  "badgeTitle": "NHÀ KHÁM PHÁ VÙNG ĐẤT SỐ TỰ NHIÊN",
+  "intro": "Chào mừng em đến thung lũng xanh và lâu đài số học! Hãy cùng làm quen với các số tự nhiên nhé.",
+  "questions": [
+    {
+      "id": "s01-q01",
+      "stageId": 1,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 1,
+      "type": "matching",
+      "prompt": { "text": "Nối mỗi số với cách đọc tương ứng." },
+      "left": [
+        { "id": "l1", "text": "72 005" },
+        { "id": "l2", "text": "40 015" },
+        { "id": "l3", "text": "85 006" }
+      ],
+      "right": [
+        { "id": "r1", "text": "Bốn mươi nghìn không trăm mười lăm" },
+        { "id": "r2", "text": "Tám mươi lăm nghìn không trăm linh sáu" },
+        { "id": "r3", "text": "Bảy mươi hai nghìn không trăm linh năm" }
+      ],
+      "answer": {
+        "pairs": [
+          { "leftId": "l1", "rightId": "r3" },
+          { "leftId": "l2", "rightId": "r1" },
+          { "leftId": "l3", "rightId": "r2" }
+        ]
+      },
+      "explanation": "Đọc phần nghìn trước rồi đọc ba chữ số cuối. Ví dụ 72 005: \"bảy mươi hai nghìn\", rồi \"không trăm linh năm\".",
+      "explanationSource": "draft",
+      "topic": "Đọc số có năm chữ số",
+      "sgkLesson": "Bài 1"
+    },
+    {
+      "id": "s01-q02",
+      "stageId": 1,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 2,
+      "type": "numeric",
+      "prompt": {
+        "text": "Quan sát số 46 128. Chữ số 6 nằm ở hàng nghìn. Hãy điền giá trị của chữ số 6."
+      },
+      "figure": {
+        "kind": "place-value-table",
+        "props": {
+          "columns": ["Chục nghìn", "Nghìn", "Trăm", "Chục", "Đơn vị"],
+          "values": ["4", "6", "1", "2", "8"],
+          "highlight": 1
+        },
+        "alt": "Bảng hàng của số 46 128, chữ số 6 ở cột hàng nghìn"
+      },
+      "fields": [{ "id": "v", "label": "Giá trị của chữ số 6" }],
+      "answer": { "values": { "v": "6000" } },
+      "explanation": "Chữ số 6 đứng ở hàng nghìn nên có giá trị 6 nghìn, tức là 6 000.",
+      "explanationSource": "draft",
+      "topic": "Giá trị của chữ số theo hàng",
+      "sgkLesson": "Bài 1"
+    },
+    {
+      "id": "s01-q03",
+      "stageId": 1,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 3,
+      "type": "numeric",
+      "prompt": {
+        "text": "Hoàn thành bảng phân tích số 35 204:",
+        "context": "Hàng chục nghìn có giá trị 30 000."
+      },
+      "figure": {
+        "kind": "place-value-table",
+        "props": {
+          "columns": ["Chục nghìn", "Nghìn", "Trăm", "Chục", "Đơn vị"],
+          "values": ["3", "5", "2", "0", "4"]
+        },
+        "alt": "Bảng hàng của số 35 204"
+      },
+      "fields": [
+        { "id": "nghin", "label": "Nghìn" },
+        { "id": "tram", "label": "Trăm" },
+        { "id": "chuc", "label": "Chục" },
+        { "id": "donvi", "label": "Đơn vị" }
+      ],
+      "answer": { "values": { "nghin": "5000", "tram": "200", "chuc": "0", "donvi": "4" } },
+      "explanation": "Mỗi chữ số có giá trị theo hàng của nó: 5 ở hàng nghìn là 5 000, 2 ở hàng trăm là 200, 0 ở hàng chục là 0, 4 ở hàng đơn vị là 4.",
+      "explanationSource": "draft",
+      "topic": "Cấu tạo số",
+      "sgkLesson": "Bài 1"
+    },
+    {
+      "id": "s01-q04",
+      "stageId": 1,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 4,
+      "type": "compare_sign",
+      "prompt": { "text": "Điền dấu thích hợp:" },
+      "pairs": [{ "id": "p1", "left": "58 309", "right": "58 390" }],
+      "answer": { "signs": { "p1": "<" } },
+      "explanation": "Hai số giống nhau ở hàng chục nghìn, nghìn và trăm. Đến hàng chục: 0 < 9, nên 58 309 < 58 390.",
+      "explanationSource": "draft",
+      "topic": "So sánh số tự nhiên",
+      "sgkLesson": "Bài 1"
+    },
+    {
+      "id": "s01-q05",
+      "stageId": 1,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 5,
+      "type": "numeric",
+      "prompt": { "text": "Tính: 125 × 4 = ?" },
+      "fields": [{ "id": "v", "label": "125 × 4 =" }],
+      "answer": { "values": { "v": "500" } },
+      "explanation": "125 × 4 = 100 × 4 + 25 × 4 = 400 + 100 = 500.",
+      "explanationSource": "draft",
+      "topic": "Phép nhân trong phạm vi 100 000",
+      "sgkLesson": "Bài 2"
+    },
+    {
+      "id": "s01-q06",
+      "stageId": 1,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 6,
+      "type": "numeric",
+      "prompt": { "text": "Tính: 864 : 8 = ?" },
+      "fields": [{ "id": "v", "label": "864 : 8 =" }],
+      "answer": { "values": { "v": "108" } },
+      "explanation": "Chia lần lượt từ trái sang phải: 8 : 8 = 1; hạ 6, 6 : 8 được 0; hạ 4 được 64, 64 : 8 = 8. Vậy 864 : 8 = 108.",
+      "explanationSource": "draft",
+      "topic": "Phép chia trong phạm vi 100 000",
+      "sgkLesson": "Bài 2"
+    },
+    {
+      "id": "s01-q07",
+      "stageId": 1,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 7,
+      "type": "classify",
+      "prompt": { "text": "Đưa các thẻ số sau vào đúng nhóm:" },
+      "items": [
+        { "id": "i1", "text": "125" },
+        { "id": "i2", "text": "246" },
+        { "id": "i3", "text": "308" },
+        { "id": "i4", "text": "417" },
+        { "id": "i5", "text": "520" },
+        { "id": "i6", "text": "631" }
+      ],
+      "groups": [
+        { "id": "chan", "label": "Số chẵn" },
+        { "id": "le", "label": "Số lẻ" }
+      ],
+      "answer": {
+        "assignment": { "i1": "le", "i2": "chan", "i3": "chan", "i4": "le", "i5": "chan", "i6": "le" }
+      },
+      "explanation": "Nhìn chữ số hàng đơn vị: tận cùng là 0, 2, 4, 6, 8 thì là số chẵn; tận cùng là 1, 3, 5, 7, 9 thì là số lẻ.",
+      "explanationSource": "draft",
+      "topic": "Nhận biết số chẵn, số lẻ",
+      "sgkLesson": "Bài 3"
+    },
+    {
+      "id": "s01-q08",
+      "stageId": 1,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 8,
+      "type": "true_false",
+      "prompt": { "text": "Xác định các phát biểu sau đúng hay sai:" },
+      "statements": [
+        { "id": "a", "text": "a) Biểu thức a + 125 có chứa chữ." },
+        { "id": "b", "text": "b) Biểu thức 120 + 80 chỉ có số, không có chữ." },
+        { "id": "c", "text": "c) Trong biểu thức a × 5, chữ a có thể được thay bằng một số." },
+        { "id": "d", "text": "d) Biểu thức 250 − 100 có chứa chữ." }
+      ],
+      "answer": { "values": { "a": true, "b": true, "c": true, "d": false } },
+      "explanation": "Biểu thức chứa chữ là biểu thức có số, dấu phép tính và chữ (như a). Biểu thức 250 − 100 chỉ có số nên không chứa chữ.",
+      "explanationSource": "draft",
+      "topic": "Biểu thức chứa chữ",
+      "sgkLesson": "Bài 4"
+    },
+    {
+      "id": "s01-q09",
+      "stageId": 1,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 9,
+      "type": "matching",
+      "prompt": { "text": "Nối mỗi tổng với số tương ứng:" },
+      "left": [
+        { "id": "l1", "text": "30 000 + 5 000 + 200 + 4" },
+        { "id": "l2", "text": "60 000 + 2 000 + 300 + 10 + 5" },
+        { "id": "l3", "text": "80 000 + 600 + 7" }
+      ],
+      "right": [
+        { "id": "r1", "text": "80 607" },
+        { "id": "r2", "text": "35 204" },
+        { "id": "r3", "text": "62 315" }
+      ],
+      "answer": {
+        "pairs": [
+          { "leftId": "l1", "rightId": "r2" },
+          { "leftId": "l2", "rightId": "r3" },
+          { "leftId": "l3", "rightId": "r1" }
+        ]
+      },
+      "explanation": "Viết từng số hạng vào đúng hàng của nó. Hàng nào không có số hạng thì viết chữ số 0, ví dụ 80 000 + 600 + 7 không có hàng nghìn và hàng chục nên là 80 607.",
+      "explanationSource": "draft",
+      "topic": "Phân tích cấu tạo số",
+      "sgkLesson": "Bài 1"
+    },
+    {
+      "id": "s01-q10",
+      "stageId": 1,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 10,
+      "type": "ordering",
+      "prompt": {
+        "text": "Sắp xếp các mã số theo thứ tự từ bé đến lớn để mở cổng.",
+        "context": "Bốn cánh cổng có mã số: 45 208; 45 028; 45 820; 45 280."
+      },
+      "orderLabel": "Từ bé đến lớn",
+      "items": [
+        { "id": "a", "text": "45 208" },
+        { "id": "b", "text": "45 028" },
+        { "id": "c", "text": "45 820" },
+        { "id": "d", "text": "45 280" }
+      ],
+      "answer": { "order": ["b", "a", "d", "c"] },
+      "explanation": "Các số đều bắt đầu bằng 45, nên so sánh chữ số hàng trăm: 0 < 2 < 8. Hai số có hàng trăm là 2 thì so hàng chục: 0 < 8. Ta được 45 028 < 45 208 < 45 280 < 45 820.",
+      "explanationSource": "draft",
+      "topic": "Sắp xếp số tự nhiên",
+      "sgkLesson": "Bài 1"
+    },
+    {
+      "id": "s01-q11",
+      "stageId": 1,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 11,
+      "type": "numeric",
+      "prompt": {
+        "text": "Mật mã mở cánh cổng gồm một số có năm chữ số. Hãy nhập mật mã.",
+        "context": "• Chữ số hàng chục nghìn là 4.\n• Chữ số hàng nghìn là 2.\n• Chữ số hàng trăm là 5.\n• Chữ số hàng chục là 0.\n• Chữ số hàng đơn vị là 8."
+      },
+      "fields": [{ "id": "v", "label": "Mật mã" }],
+      "answer": { "values": { "v": "42508" } },
+      "explanation": "Viết các chữ số lần lượt từ hàng chục nghìn đến hàng đơn vị: 4, 2, 5, 0, 8. Ta được 42 508.",
+      "explanationSource": "draft",
+      "topic": "Tìm số theo điều kiện về hàng",
+      "sgkLesson": "Bài 1"
+    },
+    {
+      "id": "s01-q12",
+      "stageId": 1,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 12,
+      "type": "numeric",
+      "prompt": { "text": "Tính: 36 524 + 17 389 = ?" },
+      "fields": [{ "id": "v", "label": "36 524 + 17 389 =" }],
+      "answer": { "values": { "v": "53913" } },
+      "explanation": "Đặt tính thẳng hàng rồi cộng từ phải sang trái, nhớ khi tổng một hàng từ 10 trở lên: 4 + 9 = 13 viết 3 nhớ 1; 2 + 8 + 1 = 11 viết 1 nhớ 1; 5 + 3 + 1 = 9; 6 + 7 = 13 viết 3 nhớ 1; 3 + 1 + 1 = 5.",
+      "explanationSource": "draft",
+      "topic": "Thực hiện phép cộng",
+      "sgkLesson": "Bài 2"
+    },
+    {
+      "id": "s01-q13",
+      "stageId": 1,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 13,
+      "type": "fix_error",
+      "prompt": {
+        "text": "Bạn Minh tính: 120 + 80 × 3 = 600. Hãy phát hiện lỗi sai và nhập kết quả đúng."
+      },
+      "steps": [
+        { "id": "st1", "text": "120 + 80 = 200" },
+        { "id": "st2", "text": "200 × 3 = 600" }
+      ],
+      "correction": { "mode": "numeric", "label": "Kết quả đúng của 120 + 80 × 3" },
+      "answer": { "stepId": "st1", "value": "360" },
+      "explanation": "Minh đã cộng trước. Trong biểu thức có cộng và nhân, ta nhân trước rồi cộng sau: 80 × 3 = 240, rồi 120 + 240 = 360.",
+      "explanationSource": "draft",
+      "topic": "Thứ tự thực hiện phép tính",
+      "sgkLesson": "Bài 2"
+    },
+    {
+      "id": "s01-q14",
+      "stageId": 1,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 14,
+      "type": "classify",
+      "prompt": { "text": "Phân loại các thẻ số sau:" },
+      "items": [
+        { "id": "i1", "text": "125" },
+        { "id": "i2", "text": "246" },
+        { "id": "i3", "text": "317" },
+        { "id": "i4", "text": "408" },
+        { "id": "i5", "text": "531" },
+        { "id": "i6", "text": "620" }
+      ],
+      "groups": [
+        { "id": "chan", "label": "Số chẵn" },
+        { "id": "le", "label": "Số lẻ" }
+      ],
+      "answer": {
+        "assignment": { "i1": "le", "i2": "chan", "i3": "le", "i4": "chan", "i5": "le", "i6": "chan" }
+      },
+      "explanation": "Chỉ cần nhìn chữ số tận cùng: 6, 8, 0 là chữ số chẵn nên 246, 408, 620 là số chẵn; 5, 7, 1 là chữ số lẻ nên 125, 317, 531 là số lẻ.",
+      "explanationSource": "draft",
+      "topic": "Số chẵn, số lẻ",
+      "sgkLesson": "Bài 3"
+    },
+    {
+      "id": "s01-q15",
+      "stageId": 1,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 15,
+      "type": "true_false",
+      "prompt": {
+        "text": "Nhận xét của Lan đúng hay sai?",
+        "context": "Cho biểu thức: A = a × 5 + 20.\nVới a = 8, bạn Lan tính A = 60."
+      },
+      "statements": [{ "id": "s1", "text": "Với a = 8 thì A = 60." }],
+      "answer": { "values": { "s1": true } },
+      "explanation": "Thay a = 8 vào biểu thức: A = 8 × 5 + 20 = 40 + 20 = 60. Vậy Lan tính đúng.",
+      "explanationSource": "draft",
+      "topic": "Tính giá trị biểu thức chứa chữ",
+      "sgkLesson": "Bài 4"
+    },
+    {
+      "id": "s01-q16",
+      "stageId": 1,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 16,
+      "type": "numeric",
+      "prompt": {
+        "text": "Hoàn thành dãy: 120; 140; 160; 180; ...; ...",
+        "context": "Các thẻ số: 190; 200; 220; 240."
+      },
+      "figure": {
+        "kind": "number-cards",
+        "props": { "values": ["190", "200", "220", "240"] },
+        "alt": "Bốn thẻ số 190, 200, 220, 240"
+      },
+      "fields": [
+        { "id": "f5", "label": "Số thứ năm" },
+        { "id": "f6", "label": "Số thứ sáu" }
+      ],
+      "answer": { "values": { "f5": "200", "f6": "220" } },
+      "explanation": "Mỗi số trong dãy hơn số liền trước 20 đơn vị. Vậy sau 180 là 180 + 20 = 200, rồi 200 + 20 = 220.",
+      "explanationSource": "draft",
+      "topic": "Quy luật dãy số",
+      "sgkLesson": "Bài 6"
+    },
+    {
+      "id": "s01-q17",
+      "stageId": 1,
+      "level": "van_dung",
+      "points": 30,
+      "position": 17,
+      "type": "numeric",
+      "prompt": {
+        "text": "Hỏi cửa hàng còn lại bao nhiêu quyển vở?",
+        "context": "Một cửa hàng có 12 500 quyển vở. Cửa hàng nhập thêm 3 250 quyển, sau đó bán đi 4 500 quyển."
+      },
+      "fields": [{ "id": "v", "suffix": "quyển" }],
+      "answer": { "values": { "v": "11250" } },
+      "explanation": "Sau khi nhập thêm: 12 500 + 3 250 = 15 750 quyển. Sau khi bán: 15 750 − 4 500 = 11 250 quyển.",
+      "explanationSource": "draft",
+      "topic": "Phép cộng và phép trừ trong thực tế",
+      "sgkLesson": "Bài 5"
+    },
+    {
+      "id": "s01-q18",
+      "stageId": 1,
+      "level": "van_dung",
+      "points": 30,
+      "position": 18,
+      "type": "matching",
+      "prompt": {
+        "text": "Nối mỗi yêu cầu với phép tính thích hợp:",
+        "context": "Một nhà máy đóng 24 chiếc bút vào mỗi hộp. Nhà máy có 1 200 chiếc bút."
+      },
+      "left": [
+        { "id": "l1", "text": "Tìm số bút trong 5 hộp" },
+        { "id": "l2", "text": "Tìm số hộp đóng được từ 1 200 chiếc bút" },
+        { "id": "l3", "text": "Tìm số bút trong 10 hộp" }
+      ],
+      "right": [
+        { "id": "r1", "text": "24 × 10" },
+        { "id": "r2", "text": "24 × 5" },
+        { "id": "r3", "text": "1 200 : 24" }
+      ],
+      "answer": {
+        "pairs": [
+          { "leftId": "l1", "rightId": "r2" },
+          { "leftId": "l2", "rightId": "r3" },
+          { "leftId": "l3", "rightId": "r1" }
+        ]
+      },
+      "explanation": "Tìm số bút trong nhiều hộp thì lấy số bút một hộp nhân với số hộp. Tìm số hộp thì lấy tổng số bút chia cho số bút mỗi hộp.",
+      "explanationSource": "draft",
+      "topic": "Phép nhân và phép chia",
+      "sgkLesson": "Bài 2"
+    },
+    {
+      "id": "s01-q19",
+      "stageId": 1,
+      "level": "van_dung",
+      "points": 30,
+      "position": 19,
+      "type": "multi_choice",
+      "prompt": {
+        "text": "Chọn tất cả các số vừa lớn hơn 300 vừa là số chẵn.",
+        "context": "Một chiếc hộp chứa các thẻ số: 128; 235; 346; 457; 568; 679."
+      },
+      "options": [
+        { "id": "a", "text": "128" },
+        { "id": "b", "text": "235" },
+        { "id": "c", "text": "346" },
+        { "id": "d", "text": "457" },
+        { "id": "e", "text": "568" },
+        { "id": "f", "text": "679" }
+      ],
+      "answer": { "optionIds": ["c", "e"] },
+      "explanation": "Số chẵn là 128, 346, 568. Trong đó 128 bé hơn 300, nên chỉ còn 346 và 568 thỏa mãn cả hai điều kiện.",
+      "explanationSource": "draft",
+      "topic": "Số chẵn, số lẻ và điều kiện về giá trị số",
+      "sgkLesson": "Bài 3"
+    },
+    {
+      "id": "s01-q20",
+      "stageId": 1,
+      "level": "van_dung",
+      "points": 30,
+      "position": 20,
+      "type": "classify",
+      "prompt": {
+        "text": "Đưa các thẻ biểu thức vào hai nhóm:",
+        "context": "Một cửa hàng có a chiếc bánh. Buổi sáng bán 25 chiếc, buổi chiều bán 18 chiếc."
+      },
+      "items": [
+        { "id": "t1", "text": "a − 25 − 18" },
+        { "id": "t2", "text": "a + 25 + 18" },
+        { "id": "t3", "text": "a − (25 + 18)" },
+        { "id": "t4", "text": "a + 25 − 18" }
+      ],
+      "groups": [
+        { "id": "g1", "label": "Nhóm 1: Biểu thị số bánh còn lại" },
+        { "id": "g2", "label": "Nhóm 2: Không biểu thị số bánh còn lại" }
+      ],
+      "answer": { "assignment": { "t1": "g1", "t2": "g2", "t3": "g1", "t4": "g2" } },
+      "explanation": "Bán đi thì số bánh giảm, nên phải trừ cả 25 và 18 khỏi a: a − 25 − 18 hoặc a − (25 + 18). Hai biểu thức có dấu cộng 25 là sai.",
+      "explanationSource": "draft",
+      "topic": "Biểu thức chứa chữ",
+      "sgkLesson": "Bài 4"
+    },
+    {
+      "id": "s01-q21",
+      "stageId": 1,
+      "level": "van_dung",
+      "points": 30,
+      "position": 21,
+      "type": "numeric",
+      "prompt": {
+        "text": "Điền kết quả theo từng bước:",
+        "context": "Một thư viện có 12 500 quyển sách. Thư viện mua thêm 2 500 quyển. Sau đó, thư viện chuyển 3 000 quyển đến trường khác và mua bổ sung thêm 1 500 quyển."
+      },
+      "fields": [
+        { "id": "b1", "label": "Sau khi mua thêm lần đầu", "suffix": "quyển" },
+        { "id": "b2", "label": "Sau khi chuyển sách", "suffix": "quyển" },
+        { "id": "b3", "label": "Số sách cuối cùng", "suffix": "quyển" }
+      ],
+      "answer": { "values": { "b1": "15000", "b2": "12000", "b3": "13500" } },
+      "explanation": "Bước 1: 12 500 + 2 500 = 15 000. Bước 2: 15 000 − 3 000 = 12 000. Bước 3: 12 000 + 1 500 = 13 500.",
+      "explanationSource": "draft",
+      "topic": "Bài toán có ba bước tính",
+      "sgkLesson": "Bài 5"
+    },
+    {
+      "id": "s01-q22",
+      "stageId": 1,
+      "level": "van_dung",
+      "points": 30,
+      "position": 22,
+      "type": "multi_choice",
+      "prompt": {
+        "text": "Chọn tất cả các phép tính đúng có thể dùng để tìm số bóng còn lại.",
+        "context": "Một cửa hàng có 8 thùng bóng, mỗi thùng chứa 125 quả. Cửa hàng đã bán 350 quả."
+      },
+      "figure": {
+        "kind": "objects",
+        "props": { "emoji": "📦", "count": 8 },
+        "alt": "8 thùng bóng"
+      },
+      "options": [
+        { "id": "a", "text": "125 × 8 − 350" },
+        { "id": "b", "text": "8 × 125 − 350" },
+        { "id": "c", "text": "125 × (8 − 350)" },
+        { "id": "d", "text": "350 − 125 × 8" }
+      ],
+      "answer": { "optionIds": ["a", "b"] },
+      "explanation": "Số bóng lúc đầu là 125 × 8 (hay 8 × 125, đổi chỗ thừa số không đổi tích), rồi trừ đi 350 quả đã bán. Hai phép tính còn lại đặt phép trừ sai chỗ.",
+      "explanationSource": "draft",
+      "topic": "Phép nhân và phép trừ",
+      "sgkLesson": "Bài 2"
+    },
+    {
+      "id": "s01-q23",
+      "stageId": 1,
+      "level": "van_dung",
+      "points": 30,
+      "position": 23,
+      "type": "digit_cards",
+      "prompt": {
+        "text": "Sử dụng mỗi thẻ một lần để tạo số có năm chữ số thỏa mãn các điều kiện.",
+        "context": "• Số lớn hơn 30 000.\n• Là số chẵn.\n• Có chữ số hàng nghìn là 5."
+      },
+      "cards": [
+        { "id": "c1", "digit": "0" },
+        { "id": "c2", "digit": "2" },
+        { "id": "c3", "digit": "3" },
+        { "id": "c4", "digit": "5" },
+        { "id": "c5", "digit": "8" }
+      ],
+      "slots": 5,
+      "answer": { "value": "35208", "alsoAccept": ["35802"] },
+      "explanation": "Đặt 5 ở hàng nghìn, chữ số đầu là 3 để số lớn hơn 30 000, và chữ số cuối phải chẵn. Ví dụ 35 208 hoặc 35 802.",
+      "explanationSource": "draft",
+      "topic": "Tạo số theo điều kiện",
+      "sgkLesson": "Bài 1, Bài 3"
+    },
+    {
+      "id": "s01-q24",
+      "stageId": 1,
+      "level": "van_dung",
+      "points": 30,
+      "position": 24,
+      "type": "fix_error",
+      "prompt": {
+        "text": "Bạn Nam tính: 250 + 3 + 45 − 80 = 218. Hãy phát hiện lỗi sai và nhập kết quả đúng.",
+        "context": "Một trang trại có 250 con gà. Trang trại mua thêm 3 đàn gà, mỗi đàn có 45 con. Sau đó bán đi 80 con."
+      },
+      "steps": [
+        { "id": "st1", "text": "250 + 3 = 253" },
+        { "id": "st2", "text": "253 + 45 = 298" },
+        { "id": "st3", "text": "298 − 80 = 218" }
+      ],
+      "correction": { "mode": "numeric", "label": "Số con gà còn lại (kết quả đúng)" },
+      "answer": { "stepId": "st1", "value": "305" },
+      "explanation": "3 đàn, mỗi đàn 45 con thì phải nhân: 3 × 45 = 135 con, không phải cộng 3 rồi cộng 45. Kết quả đúng: 250 + 135 − 80 = 305 con.",
+      "explanationSource": "draft",
+      "topic": "Bài toán có ba bước tính",
+      "sgkLesson": "Bài 5"
+    },
+    {
+      "id": "s01-q25",
+      "stageId": 1,
+      "level": "van_dung",
+      "points": 30,
+      "position": 25,
+      "type": "numeric",
+      "prompt": {
+        "text": "Với a = 25, giá trị của B là bao nhiêu?",
+        "context": "Cho biểu thức: B = 120 + a × 4."
+      },
+      "fields": [{ "id": "v", "label": "B =" }],
+      "answer": { "values": { "v": "220" } },
+      "explanation": "Thay a = 25: B = 120 + 25 × 4. Nhân trước: 25 × 4 = 100, rồi cộng: 120 + 100 = 220.",
+      "explanationSource": "draft",
+      "topic": "Biểu thức chứa chữ",
+      "sgkLesson": "Bài 4"
+    },
+    {
+      "id": "s01-q26",
+      "stageId": 1,
+      "level": "van_dung",
+      "points": 30,
+      "position": 26,
+      "type": "true_false",
+      "prompt": {
+        "text": "Xác định các nhận xét sau đúng hay sai:",
+        "context": "Một trường tổ chức mua quà cho học sinh:\n• Phương án A: Mua 20 hộp bút, mỗi hộp 25 000 đồng.\n• Phương án B: Mua 25 hộp bút, mỗi hộp 20 000 đồng."
+      },
+      "statements": [
+        { "id": "a", "text": "a) Phương án A hết 500 000 đồng." },
+        { "id": "b", "text": "b) Phương án B hết 500 000 đồng." },
+        { "id": "c", "text": "c) Phương án A tiết kiệm hơn phương án B." },
+        { "id": "d", "text": "d) Hai phương án có số tiền bằng nhau." }
+      ],
+      "answer": { "values": { "a": true, "b": true, "c": false, "d": true } },
+      "explanation": "Phương án A: 25 000 × 20 = 500 000 đồng. Phương án B: 20 000 × 25 = 500 000 đồng. Hai phương án tốn bằng nhau nên không phương án nào tiết kiệm hơn.",
+      "explanationSource": "draft",
+      "topic": "So sánh các phương án tính toán",
+      "sgkLesson": "Bài 2, Bài 6"
+    },
+    {
+      "id": "s01-q27",
+      "stageId": 1,
+      "level": "van_dung_cao",
+      "points": 50,
+      "position": 27,
+      "type": "digit_cards",
+      "prompt": {
+        "text": "Mật mã kho báu là một số có năm chữ số. Hãy chọn năm thẻ, mỗi thẻ dùng một lần, để tạo số lớn nhất thỏa mãn các điều kiện.",
+        "context": "• Số có năm chữ số.\n• Là số chẵn.\n• Chữ số hàng nghìn là 7."
+      },
+      "cards": [
+        { "id": "c1", "digit": "0" },
+        { "id": "c2", "digit": "2" },
+        { "id": "c3", "digit": "4" },
+        { "id": "c4", "digit": "5" },
+        { "id": "c5", "digit": "7" },
+        { "id": "c6", "digit": "9" }
+      ],
+      "slots": 5,
+      "answer": { "value": "97542" },
+      "explanation": "Hàng nghìn đã là 7, nên đặt chữ số lớn nhất còn lại là 9 ở hàng chục nghìn. Các hàng sau xếp số lớn trước (5, 4), và hàng đơn vị phải chẵn nên chọn 2: được 97 542.",
+      "explanationSource": "draft",
+      "topic": "Tạo số theo nhiều điều kiện",
+      "sgkLesson": "Bài 1, Bài 3"
+    },
+    {
+      "id": "s01-q28",
+      "stageId": 1,
+      "level": "van_dung_cao",
+      "points": 50,
+      "position": 28,
+      "type": "numeric",
+      "prompt": {
+        "text": "Điền kết quả theo từng bước:",
+        "context": "Một cửa hàng có 15 000 quyển vở.\n• Buổi sáng bán 2 500 quyển.\n• Buổi chiều bán số vở gấp đôi buổi sáng.\n• Cuối ngày, cửa hàng nhập thêm 3 000 quyển."
+      },
+      "fields": [
+        { "id": "b1", "label": "Số vở bán buổi chiều", "suffix": "quyển" },
+        { "id": "b2", "label": "Tổng số vở đã bán", "suffix": "quyển" },
+        { "id": "b3", "label": "Số vở cuối ngày", "suffix": "quyển" }
+      ],
+      "answer": { "values": { "b1": "5000", "b2": "7500", "b3": "10500" } },
+      "explanation": "Buổi chiều: 2 500 × 2 = 5 000 quyển. Cả ngày bán: 2 500 + 5 000 = 7 500 quyển. Cuối ngày: 15 000 − 7 500 + 3 000 = 10 500 quyển.",
+      "explanationSource": "draft",
+      "topic": "Bài toán có ba bước tính",
+      "sgkLesson": "Bài 2, Bài 5"
+    },
+    {
+      "id": "s01-q29",
+      "stageId": 1,
+      "level": "van_dung_cao",
+      "points": 50,
+      "position": 29,
+      "type": "numeric",
+      "prompt": {
+        "text": "Hãy nhập số có năm chữ số thỏa mãn tất cả điều kiện.",
+        "context": "• Lớn hơn 25 000 và bé hơn 26 000.\n• Chữ số hàng trăm là 4.\n• Chữ số hàng chục là 0.\n• Chữ số hàng đơn vị là 1.\n• Là số lẻ."
+      },
+      "fields": [{ "id": "v", "label": "Số bí mật" }],
+      "answer": { "values": { "v": "25401" } },
+      "explanation": "Số nằm giữa 25 000 và 26 000 nên bắt đầu bằng 25. Ghép tiếp hàng trăm 4, hàng chục 0, hàng đơn vị 1 được 25 401; số này tận cùng là 1 nên là số lẻ.",
+      "explanationSource": "draft",
+      "topic": "Số tự nhiên, số chẵn, số lẻ và điều kiện về hàng",
+      "sgkLesson": "Bài 1, Bài 3"
+    },
+    {
+      "id": "s01-q30",
+      "stageId": 1,
+      "level": "van_dung_cao",
+      "points": 50,
+      "position": 30,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Hỏi cuối ngày thư viện có bao nhiêu quyển sách?",
+        "context": "Một trường tổ chức ngày hội đọc sách. Nhà trường chuẩn bị 24 thùng sách, mỗi thùng có 125 quyển.\n• Buổi sáng, học sinh mượn 850 quyển.\n• Buổi chiều, học sinh mượn số sách gấp đôi buổi sáng.\n• Cuối ngày, nhà trường bổ sung thêm 500 quyển sách."
+      },
+      "options": [
+        { "id": "a", "text": "850 quyển" },
+        { "id": "b", "text": "900 quyển" },
+        { "id": "c", "text": "950 quyển" },
+        { "id": "d", "text": "1 000 quyển" }
+      ],
+      "answer": { "optionId": "c" },
+      "explanation": "Lúc đầu có 125 × 24 = 3 000 quyển. Buổi chiều mượn 850 × 2 = 1 700 quyển, cả ngày mượn 850 + 1 700 = 2 550 quyển. Cuối ngày còn 3 000 − 2 550 + 500 = 950 quyển.",
+      "explanationSource": "draft",
+      "topic": "Tổng hợp phép nhân, phép cộng, phép trừ trong bài toán nhiều bước",
+      "sgkLesson": "Bài 2, Bài 5, Bài 6"
+    }
+  ]
+}
