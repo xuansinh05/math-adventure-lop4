@@ -32,8 +32,8 @@ Mỗi việc D là một phần (hoặc toàn bộ) của các việc T bên dư
 **Kiểm tra:** script kiểm tra dung lượng; xem bằng mắt.
 
 ### D4: Schema nội dung, hàm chấm, Chặng 1–2 (→ T7, T8, một phần T9)
-- [ ] Hàm chấm cho mọi dạng câu có trong Chặng 1–2, có unit test
-- [ ] `content:check` pass cho Chặng 1 và Chặng 2 (60 câu, có lời giải thích)
+- [x] Hàm chấm cho mọi dạng câu có trong Chặng 1–2, có unit test
+- [x] `content:check` pass cho Chặng 1 và Chặng 2 (60 câu, có lời giải thích)
 **Kiểm tra:** `npm test`, `npm run content:check`.
 
 ### D5: Đăng nhập học sinh (→ T14, T15)
@@ -63,6 +63,7 @@ Mỗi việc D là một phần (hoặc toàn bộ) của các việc T bên dư
 
 ### D10: Ôn luyện (→ một phần T12, T31, T32)
 - [ ] Thư viện 13 thẻ chủ đề; chủ đề 1–2 (Bài 1–9) làm được, đáp án và hướng dẫn chỉ hiện sau khi trả lời; các chủ đề khác hiện "Sắp mở"
+  - [x] Dữ liệu: `content/review/index.json` (13 chủ đề), `topic-01.json`, `topic-02.json` đạt `content:check`
 **Kiểm tra:** xem thử; unit test cho dữ liệu chủ đề 1–2.
 
 ### D11: Giáo viên, bản chỉ xem (→ T16, một phần T35, T39)
@@ -77,6 +78,7 @@ Mỗi việc D là một phần (hoặc toàn bộ) của các việc T bên dư
 
 ### D13 (nếu kịp): Chặng 3 (→ một phần T9)
 - [ ] `content:check` pass cho Chặng 3; chơi được trên bản demo
+  - [x] Dữ liệu: `content/stages/stage-03.json` đạt `content:check`
 
 ### Checkpoint Demo (11:00 ngày 25/12)
 - [ ] Đi hết được "nhập tên → Chặng 1 → mở Chặng 2 → Chặng 2" trên điện thoại và máy tính
@@ -155,9 +157,9 @@ Mỗi việc D là một phần (hoặc toàn bộ) của các việc T bên dư
 ### T7: Schema nội dung và hàm chấm cho 10 dạng câu hỏi
 **Mô tả:** `content/schema.ts` (Zod) cho câu Thử thách và bài Ôn luyện, gồm dữ liệu hình minh họa. `shared/grading/*` cho 10 dạng (single_choice, multi_choice, numeric, true_false, matching, classify, ordering, fix_error, digit_cards, compare_sign); chuẩn hóa số (bỏ dấu cách phân cách hàng nghìn).
 **Nghiệm thu:**
-- [ ] Phủ 100% nhánh `shared/grading`
-- [ ] Mỗi dạng có test cho trường hợp đúng, sai và thiếu dữ liệu
-- [ ] Nhập "6 000", "6000" và "6.000" đều được chấp nhận cho đáp án 6000
+- [x] Phủ 100% nhánh `shared/grading`
+- [x] Mỗi dạng có test cho trường hợp đúng, sai và thiếu dữ liệu
+- [x] Nhập "6 000", "6000" và "6.000" đều được chấp nhận cho đáp án 6000
 **Kiểm tra:** `npm test -- --coverage shared/grading`
 **Phụ thuộc:** T1 · **File:** `content/schema.ts`, `shared/types.ts`, `shared/grading/index.ts`, `shared/grading/*.test.ts` · **Kích thước:** M
 
