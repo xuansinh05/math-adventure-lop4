@@ -1,0 +1,85 @@
+/*
+ * Design token MATH ADVENTURE (spec mục 9.1).
+ * Mọi cặp chữ/nền dưới đây đạt tương phản >= 4.5:1 (WCAG AA):
+ *   ink / surface ≈ 14:1, ink-muted / surface ≈ 7:1,
+ *   on-primary / primary ≈ 6.1:1, on-explore / explore ≈ 5:1,
+ *   ink / reward ≈ 7.9:1, on-challenge / challenge ≈ 5.2:1,
+ *   magic-ink / magic ≈ 6.4:1, on-danger / danger ≈ 6.5:1,
+ *   white / mọi màu stage-N ≥ 4.8:1.
+ * Màu nền nhạt (*-soft) chỉ dùng với chữ ink hoặc màu đậm cùng họ.
+ */
+@theme {
+  --font-display: 'Baloo 2', 'Nunito', system-ui, sans-serif;
+  --font-body: 'Nunito', system-ui, sans-serif;
+
+  --color-ink: #1f2a44;
+  --color-ink-muted: #4a5568;
+  --color-surface: #fff8ec;
+  --color-surface-raised: #ffffff;
+  --color-surface-sunken: #f6ead3;
+  --color-border: #e3d3b4;
+  --color-border-strong: #b89a6a;
+
+  --color-primary: #1d5fbf;
+  --color-primary-strong: #164a96;
+  --color-primary-soft: #dbe8fb;
+  --color-on-primary: #ffffff;
+
+  --color-explore: #2e7d32;
+  --color-explore-strong: #23612a;
+  --color-explore-soft: #dcf1dd;
+  --color-on-explore: #ffffff;
+
+  --color-reward: #f5b700;
+  --color-reward-strong: #c99600;
+  --color-reward-soft: #fff1c2;
+  --color-on-reward: #1f2a44;
+
+  --color-challenge: #c2410c;
+  --color-challenge-strong: #9a3412;
+  --color-challenge-soft: #ffe4cc;
+  --color-on-challenge: #ffffff;
+
+  --color-magic: #e9ddfb;
+  --color-magic-strong: #c9b3f2;
+  --color-magic-ink: #5b3a9e;
+
+  --color-danger: #b42318;
+  --color-danger-soft: #fde4e1;
+  --color-on-danger: #ffffff;
+
+  --color-focus: #1d5fbf;
+
+  /* Màu nhấn 11 chặng (theo màu chủ đạo ở mục VI.2 yêu cầu gốc) */
+  --color-stage-1: #15803d;
+  --color-stage-2: #0369a1;
+  --color-stage-3: #c2410c;
+  --color-stage-4: #0f766e;
+  --color-stage-5: #b91c1c;
+  --color-stage-6: #047857;
+  --color-stage-7: #b45309;
+  --color-stage-8: #6d28d9;
+  --color-stage-9: #0e7490;
+  --color-stage-10: #1d4ed8;
+  --color-stage-11: #a16207;
+
+  /* Thang khoảng cách: bội số của 4px (p-1 = 4px, p-4 = 16px...) */
+  --spacing: 0.25rem;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-pill: 9999px;
+
+  --shadow-card: 0 2px 0 rgb(31 42 68 / 0.08), 0 6px 16px rgb(31 42 68 / 0.08);
+  --shadow-raised: 0 4px 0 rgb(31 42 68 / 0.12), 0 12px 28px rgb(31 42 68 / 0.14);
+  --shadow-button: 0 4px 0 rgb(31 42 68 / 0.25);
+  --shadow-button-pressed: 0 1px 0 rgb(31 42 68 / 0.25);
+
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+}
