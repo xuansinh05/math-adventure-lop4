@@ -45,7 +45,11 @@ export const router = createBrowserRouter([
           },
           {
             path: '/chang/:id/lam-bai',
-            lazy: async () => ({ Component: (await import('../features/stage/QuizPlaceholderPage')).QuizPlaceholderPage }),
+            lazy: async () => ({ Component: (await import('../features/stage/QuizPage')).QuizPage }),
+          },
+          {
+            path: '/chang/:id/ket-qua',
+            lazy: async () => ({ Component: (await import('../features/stage/ResultPage')).ResultPage }),
           },
         ],
       },
