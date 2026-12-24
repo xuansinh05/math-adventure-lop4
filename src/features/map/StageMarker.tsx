@@ -84,18 +84,23 @@ export function StageMarker({ stage, summary, isCurrent, avatar, onSelect }: Sta
             isCurrent && 'border-reward-strong ring-2 ring-reward',
           )}
         >
-          <span className="max-w-[7rem] font-display text-sm leading-tight font-bold text-wood-ink xl:max-w-[7.5rem] xl:text-[0.9375rem]">
+          <span
+            className={cx(
+              'max-w-[7rem] font-display text-sm leading-tight font-bold text-wood-ink xl:max-w-[7.5rem] xl:text-[0.9375rem]',
+              locked && 'max-[768px]:hidden',
+            )}
+          >
             {stage.displayName}
           </span>
           {comingSoon ? (
-            <span className="mt-0.5 inline-flex items-center gap-1 rounded-pill bg-ink px-2 text-xs font-bold text-on-primary">
+            <span className="mt-0.5 inline-flex items-center gap-1 rounded-pill bg-ink px-2 text-[0.8125rem] font-bold whitespace-nowrap text-on-primary">
               <Lock className="size-3" strokeWidth={3} /> Sắp mở
             </span>
           ) : (
             <StarRow stars={summary.stars} className="mt-0.5" />
           )}
           {needsMoreCorrect(summary) && (
-            <span className="text-xs leading-tight font-bold text-challenge-strong">
+            <span className="text-[0.8125rem] leading-tight font-bold text-challenge-strong">
               Cần {summary.passThreshold} câu đúng
             </span>
           )}

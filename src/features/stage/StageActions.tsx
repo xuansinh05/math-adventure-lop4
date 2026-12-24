@@ -22,9 +22,9 @@ export function StageActions({ detail }: { detail: StageDetailResponse }) {
 
   if (inProgress) {
     return (
-      <div className="flex flex-col gap-3 sm:flex-row">
-        <Button variant="adventure" size="lg" icon={playIcon} className="flex-1" onClick={() => navigate(quizPath)}>
-          LÀM TIẾP (câu {Math.min(inProgress.answeredCount + 1, inProgress.totalCount)}/{inProgress.totalCount})
+      <div className="flex flex-col gap-3">
+        <Button variant="adventure" size="lg" icon={playIcon} className="w-full rounded-pill" onClick={() => navigate(quizPath)}>
+          LÀM TIẾP · Câu {Math.min(inProgress.answeredCount + 1, inProgress.totalCount)}/{inProgress.totalCount}
         </Button>
         <Button
           variant="secondary"

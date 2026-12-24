@@ -44,7 +44,7 @@ export function MapPage() {
           tabIndex={-1}
           className="overflow-x-auto overflow-y-hidden rounded-xl border-4 border-wood-light bg-primary-soft shadow-raised"
         >
-          <div className="relative aspect-video w-full min-w-[56rem]">
+          <div className="relative aspect-video w-full min-w-[60rem]">
             <picture>
               <source media="(max-width: 768px)" srcSet="/assets/map/world-sm.webp" />
               <img
