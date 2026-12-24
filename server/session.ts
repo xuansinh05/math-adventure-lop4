@@ -3,6 +3,8 @@ import { deleteCookie, getCookie, setCookie } from 'hono/cookie';
 import { jwtVerify, SignJWT } from 'jose';
 
 export const SESSION_COOKIE = 'ma_session';
+/** Cookie không bí mật, chỉ để giao diện biết có nên gọi /api/me hay không. */
+export const SESSION_HINT_COOKIE = 'ma_auth';
 export const SESSION_MAX_AGE_SEC = 30 * 24 * 60 * 60;
 const ISSUER = 'math-adventure';
 const AUDIENCE = 'student';
@@ -51,10 +53,17 @@ export function setSessionCookie(c: Context, token: string): void {
     path: '/',
     maxAge: SESSION_MAX_AGE_SEC,
   });
+  setCookie(c, SESSION_HINT_COOKIE, '1', {
+    secure: !isLocalhost(c),
+    sameSite: 'Lax',
+    path: '/',
+    maxAge: SESSION_MAX_AGE_SEC,
+  });
 }
 
 export function clearSessionCookie(c: Context): void {
   deleteCookie(c, SESSION_COOKIE, { path: '/', secure: !isLocalhost(c), httpOnly: true, sameSite: 'Lax' });
+  deleteCookie(c, SESSION_HINT_COOKIE, { path: '/', secure: !isLocalhost(c), sameSite: 'Lax' });
 }
 
 export function readSessionCookie(c: Context): string | undefined {

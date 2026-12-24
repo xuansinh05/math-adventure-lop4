@@ -1,6 +1,33 @@
 @import 'tailwindcss';
 @import './tokens.css';
 
+@utility text-logo {
+  background-image: linear-gradient(
+    180deg,
+    var(--color-logo-light) 0%,
+    var(--color-logo-mid) 48%,
+    var(--color-logo-deep) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 0 var(--color-logo-outline)) drop-shadow(0 -2px 0 var(--color-logo-outline))
+    drop-shadow(2px 0 0 var(--color-logo-outline)) drop-shadow(-2px 0 0 var(--color-logo-outline))
+    drop-shadow(0 5px 0 var(--color-logo-outline)) drop-shadow(0 8px 10px rgb(18 57 122 / 0.35));
+}
+
+@utility bg-wood-board {
+  background: url('/assets/ui/wood-board.webp') center / 100% 100% no-repeat;
+}
+
+@utility bg-parchment-scroll {
+  background: url('/assets/ui/parchment.webp') center / 100% 100% no-repeat;
+}
+
+@utility text-shadow-soft {
+  text-shadow: 0 1px 0 rgb(255 255 255 / 0.55);
+}
+
 @layer base {
   html {
     font-family: var(--font-body);

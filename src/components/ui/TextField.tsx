@@ -1,4 +1,4 @@
-import { useId, type InputHTMLAttributes } from 'react';
+import { useId, type InputHTMLAttributes, type ReactNode } from 'react';
 import { cx } from './cx';
 
 export interface TextFieldProps extends Omit<InputHTMLAttributes<HTMLInputElement>, 'id'> {
@@ -6,9 +6,11 @@ export interface TextFieldProps extends Omit<InputHTMLAttributes<HTMLInputElemen
   hint?: string;
   error?: string;
   id?: string;
+  /** Biểu tượng trang trí ở đầu ô nhập. */
+  icon?: ReactNode;
 }
 
-export function TextField({ label, hint, error, id, className, ...rest }: TextFieldProps) {
+export function TextField({ label, hint, error, id, icon, className, ...rest }: TextFieldProps) {
   const autoId = useId();
   const inputId = id ?? autoId;
   const hintId = hint ? `${inputId}-hint` : undefined;
@@ -17,7 +19,12 @@ export function TextField({ label, hint, error, id, className, ...rest }: TextFi
 
   return (
     <div className={cx('flex flex-col gap-1', className)}>
-      <label htmlFor={inputId} className="font-display text-lg font-semibold text-ink">
+      <label htmlFor={inputId} className="flex items-center gap-2 font-display text-lg font-semibold text-ink">
+        {icon && (
+          <span aria-hidden="true" className="inline-flex text-primary">
+            {icon}
+          </span>
+        )}
         {label}
       </label>
       <input

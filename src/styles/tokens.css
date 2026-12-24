@@ -50,6 +50,20 @@
 
   --color-focus: #1d5fbf;
 
+  /* Gỗ và giấy (khung kiểu trò chơi). wood-ink / ảnh tấm gỗ ≈ 7:1, on-wood / wood ≈ 7.8:1 */
+  --color-wood: #7a4a21;
+  --color-wood-strong: #5c3615;
+  --color-wood-light: #a8703c;
+  --color-wood-ink: #4a2608;
+  --color-on-wood: #fff8ec;
+  --color-parchment: #fbf1da;
+
+  /* Logo chữ MATH ADVENTURE */
+  --color-logo-light: #fff6b0;
+  --color-logo-mid: #ffd23f;
+  --color-logo-deep: #f59e0b;
+  --color-logo-outline: #12397a;
+
   /* Màu nhấn 11 chặng (theo màu chủ đạo ở mục VI.2 yêu cầu gốc) */
   --color-stage-1: #15803d;
   --color-stage-2: #0369a1;

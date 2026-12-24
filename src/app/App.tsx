@@ -1,4 +1,5 @@
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import { MotionConfig } from 'motion/react';
 import { RouterProvider } from 'react-router';
 import { ToastProvider } from '../components/ui/Toast';
 import { router } from './router';
@@ -10,9 +11,11 @@ const queryClient = new QueryClient({
 export function App() {
   return (
     <QueryClientProvider client={queryClient}>
-      <ToastProvider>
-        <RouterProvider router={router} />
-      </ToastProvider>
+      <MotionConfig reducedMotion="user">
+        <ToastProvider>
+          <RouterProvider router={router} />
+        </ToastProvider>
+      </MotionConfig>
     </QueryClientProvider>
   );
 }

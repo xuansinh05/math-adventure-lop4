@@ -2,7 +2,7 @@ import type { ButtonHTMLAttributes, ReactNode } from 'react';
 import { cx } from './cx';
 import { Spinner } from './Spinner';
 
-export type ButtonVariant = 'primary' | 'secondary' | 'ghost';
+export type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'adventure' | 'explore';
 export type ButtonSize = 'sm' | 'md' | 'lg';
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
@@ -20,6 +20,10 @@ const variantClass: Record<ButtonVariant, string> = {
   secondary:
     'bg-surface-raised text-primary-strong border-2 border-primary shadow-button hover:bg-primary-soft active:translate-y-[3px] active:shadow-button-pressed',
   ghost: 'bg-transparent text-primary-strong hover:bg-primary-soft',
+  adventure:
+    'bg-challenge text-on-challenge shadow-button hover:bg-challenge-strong active:translate-y-[3px] active:shadow-button-pressed',
+  explore:
+    'bg-explore text-on-explore shadow-button hover:bg-explore-strong active:translate-y-[3px] active:shadow-button-pressed',
 };
 
 const sizeClass: Record<ButtonSize, string> = {
