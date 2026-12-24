@@ -17,13 +17,13 @@ Kích thước: S = 1–2 file · M = 3–5 file · L = 5–8 file.
 Mỗi việc D là một phần (hoặc toàn bộ) của các việc T bên dưới. Phần chưa làm của T được hoàn tất trong 2 tuần sau. Code làm ở giai đoạn này là code thật, không phải bản nháp bỏ đi.
 
 ### D1: Khởi tạo dự án, token, UI cơ bản (→ T1, T3)
-- [ ] Đủ 5 lệnh `dev`, `typecheck`, `lint`, `test`, `build` chạy được; git đã khởi tạo
-- [ ] Có token màu/khoảng cách/bo góc, font Baloo 2 + Nunito; Button, Card, Dialog, ProgressBar, TextField
+- [x] Đủ 5 lệnh `dev`, `typecheck`, `lint`, `test`, `build` chạy được; git đã khởi tạo
+- [x] Có token màu/khoảng cách/bo góc, font Baloo 2 + Nunito; Button, Card, Dialog, ProgressBar, TextField
 **Kiểm tra:** chạy đủ 5 lệnh.
 
 ### D2: API Hono, Supabase, bản xem trước Netlify (→ T2)
-- [ ] `/api/health` trả về `db: true` ở local và trên `math-adventure-lop4.netlify.app` (bản xem trước)
-- [ ] Đã có scheduled function giữ cơ sở dữ liệu luôn thức
+- [x] `/api/health` trả về `db: true` ở local và trên `math-adventure-lop4.netlify.app` (bản xem trước)
+- [x] Đã có scheduled function giữ cơ sở dữ liệu luôn thức
 **Kiểm tra:** `curl` vào local và URL Netlify. **Cần anh/chị cung cấp khóa Supabase và đăng nhập Netlify CLI.**
 
 ### D3: Ảnh cho demo (→ T4, T6)
