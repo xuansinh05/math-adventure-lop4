@@ -52,8 +52,8 @@ Mỗi việc D là một phần (hoặc toàn bộ) của các việc T bên dư
 **Kiểm tra:** test API, unit test `shared/rules`.
 
 ### D8: Màn hình làm bài và kết quả (→ T22–T25, một phần T26)
-- [ ] Đủ giao diện cho mọi dạng câu trong Chặng 1–2, dùng được bằng cảm ứng và bàn phím; hình góc vẽ bằng SVG theo phong cách 3D hoạt hình
-- [ ] Phản hồi đúng/sai kèm lời giải thích; màn hình kết quả có chúc mừng hoặc khích lệ
+- [x] Đủ giao diện cho mọi dạng câu trong Chặng 1–2, dùng được bằng cảm ứng và bàn phím; hình góc vẽ bằng SVG theo phong cách 3D hoạt hình
+- [x] Phản hồi đúng/sai kèm lời giải thích; màn hình kết quả có chúc mừng hoặc khích lệ
 **Kiểm tra:** E2E "nhập tên → Chặng 1 → Chặng 2 được mở" trên desktop và iPhone giả lập.
 
 ### D9: Trang chủ, Bảng thành tích và Hướng dẫn rút gọn (→ một phần T29, T30, T34)
@@ -77,7 +77,7 @@ Mỗi việc D là một phần (hoặc toàn bộ) của các việc T bên dư
 **Kiểm tra:** chạy E2E trên URL Netlify; anh/chị bấm thử.
 
 ### D13 (nếu kịp): Chặng 3 (→ một phần T9)
-- [ ] `content:check` pass cho Chặng 3; chơi được trên bản demo
+- [x] `content:check` pass cho Chặng 3; chơi được trên bản demo
   - [x] Dữ liệu: `content/stages/stage-03.json` đạt `content:check`
 
 ### Checkpoint Demo (11:00 ngày 25/12)
