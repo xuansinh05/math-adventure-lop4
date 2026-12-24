@@ -1,0 +1,634 @@
+{
+  "stageId": 3,
+  "title": "Những con số khổng lồ",
+  "badgeTitle": "NHÀ CHINH PHỤC NHỮNG CON SỐ KHỔNG LỒ",
+  "intro": "Trước mặt em là đế chế của những con số hàng triệu. Đọc, viết và so sánh số lớn thôi nào!",
+  "questions": [
+    {
+      "id": "s03-q01",
+      "stageId": 3,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 1,
+      "type": "single_choice",
+      "prompt": { "text": "Số 325 418 được đọc là:" },
+      "options": [
+        { "id": "a", "text": "Ba trăm hai mươi lăm nghìn bốn trăm mười tám" },
+        { "id": "b", "text": "Ba trăm hai mươi lăm nghìn bốn trăm tám mươi" },
+        { "id": "c", "text": "Ba trăm hai mươi lăm nghìn bốn trăm linh tám" },
+        { "id": "d", "text": "Ba trăm hai mươi lăm nghìn năm trăm mười tám" }
+      ],
+      "answer": { "optionId": "a" },
+      "explanation": "Tách số thành hai lớp: 325 | 418. Đọc lớp nghìn \"ba trăm hai mươi lăm nghìn\", rồi đọc lớp đơn vị \"bốn trăm mười tám\".",
+      "explanationSource": "draft",
+      "topic": "Đọc số có sáu chữ số",
+      "sgkLesson": "Bài 10"
+    },
+    {
+      "id": "s03-q02",
+      "stageId": 3,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 2,
+      "type": "numeric",
+      "prompt": { "text": "Viết số gồm: bốn trăm linh tám nghìn, ba trăm hai mươi lăm." },
+      "fields": [{ "id": "v", "label": "Viết số" }],
+      "answer": { "values": { "v": "408325" } },
+      "explanation": "\"Bốn trăm linh tám nghìn\" viết là 408 ở lớp nghìn, \"ba trăm hai mươi lăm\" viết là 325 ở lớp đơn vị. Ghép lại được 408 325.",
+      "explanationSource": "draft",
+      "topic": "Viết số theo cách đọc",
+      "sgkLesson": "Bài 10"
+    },
+    {
+      "id": "s03-q03",
+      "stageId": 3,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 3,
+      "type": "single_choice",
+      "prompt": { "text": "Trong số 572 641, chữ số 7 có giá trị là bao nhiêu?" },
+      "options": [
+        { "id": "a", "text": "7" },
+        { "id": "b", "text": "70" },
+        { "id": "c", "text": "7 000" },
+        { "id": "d", "text": "70 000" }
+      ],
+      "answer": { "optionId": "d" },
+      "explanation": "Đếm từ phải sang trái: 1 đơn vị, 4 chục, 6 trăm, 2 nghìn, 7 chục nghìn. Chữ số 7 ở hàng chục nghìn nên có giá trị 70 000.",
+      "explanationSource": "draft",
+      "topic": "Giá trị của chữ số",
+      "sgkLesson": "Bài 10"
+    },
+    {
+      "id": "s03-q04",
+      "stageId": 3,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 4,
+      "type": "single_choice",
+      "prompt": { "text": "Số 1 000 000 được đọc là:" },
+      "options": [
+        { "id": "a", "text": "Một trăm nghìn" },
+        { "id": "b", "text": "Một triệu" },
+        { "id": "c", "text": "Mười triệu" },
+        { "id": "d", "text": "Một trăm triệu" }
+      ],
+      "answer": { "optionId": "b" },
+      "explanation": "Số 1 000 000 có chữ số 1 và sáu chữ số 0, đọc là \"một triệu\". Mười lần một trăm nghìn là một triệu.",
+      "explanationSource": "draft",
+      "topic": "Nhận biết số một triệu",
+      "sgkLesson": "Bài 10"
+    },
+    {
+      "id": "s03-q05",
+      "stageId": 3,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 5,
+      "type": "single_choice",
+      "prompt": { "text": "Mỗi lớp trong cách viết số tự nhiên gồm có mấy hàng?" },
+      "options": [
+        { "id": "a", "text": "Một hàng" },
+        { "id": "b", "text": "Hai hàng" },
+        { "id": "c", "text": "Ba hàng" },
+        { "id": "d", "text": "Bốn hàng" }
+      ],
+      "answer": { "optionId": "c" },
+      "explanation": "Mỗi lớp có ba hàng. Ví dụ lớp đơn vị gồm hàng đơn vị, hàng chục, hàng trăm.",
+      "explanationSource": "draft",
+      "topic": "Hàng và lớp",
+      "sgkLesson": "Bài 11"
+    },
+    {
+      "id": "s03-q06",
+      "stageId": 3,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 6,
+      "type": "single_choice",
+      "prompt": { "text": "Lớp triệu gồm những hàng nào?" },
+      "options": [
+        { "id": "a", "text": "Hàng đơn vị, hàng chục, hàng trăm" },
+        { "id": "b", "text": "Hàng nghìn, hàng chục nghìn, hàng trăm nghìn" },
+        { "id": "c", "text": "Hàng triệu, hàng chục triệu, hàng trăm triệu" },
+        { "id": "d", "text": "Hàng trăm, hàng nghìn, hàng triệu" }
+      ],
+      "answer": { "optionId": "c" },
+      "explanation": "Mỗi lớp gồm ba hàng liền nhau cùng tên lớp: lớp triệu có hàng triệu, hàng chục triệu, hàng trăm triệu.",
+      "explanationSource": "draft",
+      "topic": "Các hàng thuộc lớp triệu",
+      "sgkLesson": "Bài 11, Bài 12"
+    },
+    {
+      "id": "s03-q07",
+      "stageId": 3,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 7,
+      "type": "single_choice",
+      "prompt": { "text": "Số 348 000 làm tròn đến hàng trăm nghìn được số nào?" },
+      "options": [
+        { "id": "a", "text": "300 000" },
+        { "id": "b", "text": "350 000" },
+        { "id": "c", "text": "400 000" },
+        { "id": "d", "text": "500 000" }
+      ],
+      "answer": { "optionId": "a" },
+      "explanation": "Nhìn chữ số hàng chục nghìn là 4. Vì 4 < 5 nên giữ nguyên hàng trăm nghìn và thay các chữ số sau bằng 0: được 300 000.",
+      "explanationSource": "draft",
+      "topic": "Làm tròn số đến hàng trăm nghìn",
+      "sgkLesson": "Bài 13"
+    },
+    {
+      "id": "s03-q08",
+      "stageId": 3,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 8,
+      "type": "compare_sign",
+      "prompt": { "text": "Điền dấu thích hợp:" },
+      "pairs": [{ "id": "p1", "left": "725 430", "right": "725 340" }],
+      "answer": { "signs": { "p1": ">" } },
+      "explanation": "Hai số giống nhau ở lớp nghìn (725). Ở hàng trăm: 4 > 3, nên 725 430 > 725 340.",
+      "explanationSource": "draft",
+      "topic": "So sánh số có nhiều chữ số",
+      "sgkLesson": "Bài 14"
+    },
+    {
+      "id": "s03-q09",
+      "stageId": 3,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 9,
+      "type": "matching",
+      "prompt": { "text": "Nối mỗi tổng với số tương ứng." },
+      "left": [
+        { "id": "l1", "text": "300 000 + 40 000 + 5 000 + 200 + 60 + 8" },
+        { "id": "l2", "text": "600 000 + 20 000 + 3 000 + 500 + 4" },
+        { "id": "l3", "text": "800 000 + 7 000 + 90 + 5" }
+      ],
+      "right": [
+        { "id": "r1", "text": "623 504" },
+        { "id": "r2", "text": "345 268" },
+        { "id": "r3", "text": "807 095" }
+      ],
+      "answer": {
+        "pairs": [
+          { "leftId": "l1", "rightId": "r2" },
+          { "leftId": "l2", "rightId": "r1" },
+          { "leftId": "l3", "rightId": "r3" }
+        ]
+      },
+      "explanation": "Đặt từng số hạng vào đúng hàng, hàng nào thiếu thì ghi 0. Ví dụ 800 000 + 7 000 + 90 + 5 không có hàng chục nghìn và hàng trăm nên là 807 095.",
+      "explanationSource": "draft",
+      "topic": "Phân tích cấu tạo số",
+      "sgkLesson": "Bài 10"
+    },
+    {
+      "id": "s03-q10",
+      "stageId": 3,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 10,
+      "type": "single_choice",
+      "prompt": { "text": "Trong số 456 789, chữ số 6 nằm ở hàng nào?" },
+      "options": [
+        { "id": "a", "text": "Hàng trăm" },
+        { "id": "b", "text": "Hàng nghìn" },
+        { "id": "c", "text": "Hàng chục nghìn" },
+        { "id": "d", "text": "Hàng trăm nghìn" }
+      ],
+      "answer": { "optionId": "b" },
+      "explanation": "Đếm từ phải sang trái: 9 hàng đơn vị, 8 hàng chục, 7 hàng trăm, 6 hàng nghìn.",
+      "explanationSource": "draft",
+      "topic": "Xác định hàng của chữ số",
+      "sgkLesson": "Bài 11"
+    },
+    {
+      "id": "s03-q11",
+      "stageId": 3,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 11,
+      "type": "single_choice",
+      "prompt": { "text": "Trong số 28 456 321, chữ số 8 thuộc lớp nào?" },
+      "options": [
+        { "id": "a", "text": "Lớp đơn vị" },
+        { "id": "b", "text": "Lớp nghìn" },
+        { "id": "c", "text": "Lớp triệu" },
+        { "id": "d", "text": "Lớp trăm nghìn" }
+      ],
+      "answer": { "optionId": "c" },
+      "explanation": "Tách số thành các lớp từ phải sang: 321 là lớp đơn vị, 456 là lớp nghìn, 28 là lớp triệu. Chữ số 8 nằm trong nhóm 28 nên thuộc lớp triệu.",
+      "explanationSource": "draft",
+      "topic": "Xác định lớp của chữ số",
+      "sgkLesson": "Bài 11"
+    },
+    {
+      "id": "s03-q12",
+      "stageId": 3,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 12,
+      "type": "numeric",
+      "prompt": { "text": "Viết số gồm: hai mươi ba triệu, bốn trăm linh năm nghìn, sáu trăm mười hai." },
+      "fields": [{ "id": "v", "label": "Viết số" }],
+      "answer": { "values": { "v": "23405612" } },
+      "explanation": "Viết từng lớp: lớp triệu 23, lớp nghìn 405, lớp đơn vị 612. Ghép lại được 23 405 612.",
+      "explanationSource": "draft",
+      "topic": "Viết số trong phạm vi lớp triệu",
+      "sgkLesson": "Bài 12"
+    },
+    {
+      "id": "s03-q13",
+      "stageId": 3,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 13,
+      "type": "single_choice",
+      "prompt": { "text": "Số 672 000 khi làm tròn đến hàng trăm nghìn được số nào?" },
+      "options": [
+        { "id": "a", "text": "600 000" },
+        { "id": "b", "text": "670 000" },
+        { "id": "c", "text": "700 000" },
+        { "id": "d", "text": "800 000" }
+      ],
+      "answer": { "optionId": "c" },
+      "explanation": "Chữ số hàng chục nghìn là 7. Vì 7 ≥ 5 nên cộng thêm 1 vào hàng trăm nghìn (6 thành 7) và các chữ số sau là 0: được 700 000.",
+      "explanationSource": "draft",
+      "topic": "Làm tròn số đến hàng trăm nghìn",
+      "sgkLesson": "Bài 13"
+    },
+    {
+      "id": "s03-q14",
+      "stageId": 3,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 14,
+      "type": "ordering",
+      "prompt": { "text": "Sắp xếp các số sau theo thứ tự từ bé đến lớn:" },
+      "orderLabel": "Từ bé đến lớn",
+      "items": [
+        { "id": "a", "text": "5 230 000" },
+        { "id": "b", "text": "5 203 000" },
+        { "id": "c", "text": "5 320 000" },
+        { "id": "d", "text": "5 023 000" }
+      ],
+      "answer": { "order": ["d", "b", "a", "c"] },
+      "explanation": "Các số đều có 5 triệu. So hàng trăm nghìn: 0 < 2 < 3. Hai số có hàng trăm nghìn là 2 thì so hàng chục nghìn: 0 < 3. Ta được 5 023 000 < 5 203 000 < 5 230 000 < 5 320 000.",
+      "explanationSource": "draft",
+      "topic": "So sánh và sắp xếp số",
+      "sgkLesson": "Bài 14"
+    },
+    {
+      "id": "s03-q15",
+      "stageId": 3,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 15,
+      "type": "single_choice",
+      "prompt": { "text": "Dãy số tự nhiên bắt đầu bằng số nào?" },
+      "options": [
+        { "id": "a", "text": "0" },
+        { "id": "b", "text": "1" },
+        { "id": "c", "text": "2" },
+        { "id": "d", "text": "10" }
+      ],
+      "answer": { "optionId": "a" },
+      "explanation": "Dãy số tự nhiên là 0, 1, 2, 3, ... Số 0 là số tự nhiên bé nhất nên dãy bắt đầu bằng 0.",
+      "explanationSource": "draft",
+      "topic": "Dãy số tự nhiên",
+      "sgkLesson": "Bài 15"
+    },
+    {
+      "id": "s03-q16",
+      "stageId": 3,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 16,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Số đó là:",
+        "context": "Một số có:\n• 4 chục triệu.\n• 5 triệu.\n• 3 trăm nghìn.\n• 2 chục nghìn.\n• 6 nghìn.\n• 8 trăm.\n• 1 chục.\n• 9 đơn vị."
+      },
+      "options": [
+        { "id": "a", "text": "45 326 819" },
+        { "id": "b", "text": "45 362 819" },
+        { "id": "c", "text": "45 326 891" },
+        { "id": "d", "text": "45 236 819" }
+      ],
+      "answer": { "optionId": "a" },
+      "explanation": "Viết lần lượt các chữ số từ hàng chục triệu đến hàng đơn vị: 4, 5, 3, 2, 6, 8, 1, 9. Ta được 45 326 819.",
+      "explanationSource": "draft",
+      "topic": "Phân tích cấu tạo số theo hàng",
+      "sgkLesson": "Bài 11, Bài 12"
+    },
+    {
+      "id": "s03-q17",
+      "stageId": 3,
+      "level": "van_dung",
+      "points": 30,
+      "position": 17,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Năm nào có nhiều khách tham quan hơn?",
+        "context": "Một bảo tàng ghi nhận số lượt khách tham quan trong hai năm:\n• Năm thứ nhất: 1 250 000 lượt.\n• Năm thứ hai: 1 520 000 lượt."
+      },
+      "options": [
+        { "id": "a", "text": "Năm thứ nhất" },
+        { "id": "b", "text": "Năm thứ hai" },
+        { "id": "c", "text": "Hai năm bằng nhau" },
+        { "id": "d", "text": "Không thể xác định" }
+      ],
+      "answer": { "optionId": "b" },
+      "explanation": "Hai số đều có 1 triệu. So hàng trăm nghìn: 5 > 2, nên 1 520 000 > 1 250 000. Năm thứ hai đông khách hơn.",
+      "explanationSource": "draft",
+      "topic": "So sánh số liệu thực tế",
+      "sgkLesson": "Bài 12, Bài 14"
+    },
+    {
+      "id": "s03-q18",
+      "stageId": 3,
+      "level": "van_dung",
+      "points": 30,
+      "position": 18,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Làm tròn số dân này đến hàng trăm nghìn, ta được:",
+        "context": "Một thành phố có dân số 648 000 người."
+      },
+      "options": [
+        { "id": "a", "text": "600 000 người" },
+        { "id": "b", "text": "640 000 người" },
+        { "id": "c", "text": "650 000 người" },
+        { "id": "d", "text": "700 000 người" }
+      ],
+      "answer": { "optionId": "a" },
+      "explanation": "Chữ số hàng chục nghìn là 4, bé hơn 5, nên giữ nguyên chữ số 6 ở hàng trăm nghìn: 648 000 làm tròn được 600 000.",
+      "explanationSource": "draft",
+      "topic": "Làm tròn số",
+      "sgkLesson": "Bài 13"
+    },
+    {
+      "id": "s03-q19",
+      "stageId": 3,
+      "level": "van_dung",
+      "points": 30,
+      "position": 19,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Khu bảo tồn nào trồng được nhiều cây nhất?",
+        "context": "Ba khu bảo tồn ghi nhận số cây được trồng:\n• Khu A: 1 250 000 cây.\n• Khu B: 1 520 000 cây.\n• Khu C: 1 205 000 cây."
+      },
+      "options": [
+        { "id": "a", "text": "Khu A" },
+        { "id": "b", "text": "Khu B" },
+        { "id": "c", "text": "Khu C" },
+        { "id": "d", "text": "Ba khu bằng nhau" }
+      ],
+      "answer": { "optionId": "b" },
+      "explanation": "Ba số đều có 1 triệu. So hàng trăm nghìn: Khu B có 5, hai khu kia có 2, nên Khu B trồng nhiều cây nhất.",
+      "explanationSource": "draft",
+      "topic": "So sánh các số có nhiều chữ số",
+      "sgkLesson": "Bài 14"
+    },
+    {
+      "id": "s03-q20",
+      "stageId": 3,
+      "level": "van_dung",
+      "points": 30,
+      "position": 20,
+      "type": "single_choice",
+      "prompt": { "text": "Trong số 35 728 416, chữ số 5 có giá trị là bao nhiêu?" },
+      "options": [
+        { "id": "a", "text": "5 000" },
+        { "id": "b", "text": "500 000" },
+        { "id": "c", "text": "5 000 000" },
+        { "id": "d", "text": "50 000 000" }
+      ],
+      "answer": { "optionId": "c" },
+      "explanation": "Tách lớp: 35 | 728 | 416. Chữ số 5 đứng ở hàng triệu (lớp triệu) nên có giá trị 5 000 000.",
+      "explanationSource": "draft",
+      "topic": "Giá trị chữ số trong số lớn",
+      "sgkLesson": "Bài 11, Bài 12"
+    },
+    {
+      "id": "s03-q21",
+      "stageId": 3,
+      "level": "van_dung",
+      "points": 30,
+      "position": 21,
+      "type": "numeric",
+      "prompt": {
+        "text": "Làm tròn số sản phẩm đến hàng trăm nghìn, ta được bao nhiêu?",
+        "context": "Một nhà máy sản xuất được 849 000 sản phẩm trong một năm."
+      },
+      "fields": [{ "id": "v", "label": "Số sau khi làm tròn", "suffix": "sản phẩm" }],
+      "answer": { "values": { "v": "800000" } },
+      "explanation": "Chữ số hàng chục nghìn là 4, bé hơn 5, nên giữ nguyên chữ số 8 ở hàng trăm nghìn và thay các chữ số sau bằng 0: được 800 000.",
+      "explanationSource": "draft",
+      "topic": "Làm tròn số đến hàng trăm nghìn",
+      "sgkLesson": "Bài 13"
+    },
+    {
+      "id": "s03-q22",
+      "stageId": 3,
+      "level": "van_dung",
+      "points": 30,
+      "position": 22,
+      "type": "ordering",
+      "prompt": {
+        "text": "Sắp xếp tên các thư viện theo số sách từ nhiều nhất đến ít nhất.",
+        "context": "Ba thư viện có số sách như sau:\n• Thư viện A: 125 000 quyển.\n• Thư viện B: 152 000 quyển.\n• Thư viện C: 105 000 quyển."
+      },
+      "orderLabel": "Từ nhiều nhất đến ít nhất",
+      "items": [
+        { "id": "a", "text": "Thư viện A" },
+        { "id": "b", "text": "Thư viện B" },
+        { "id": "c", "text": "Thư viện C" }
+      ],
+      "answer": { "order": ["b", "a", "c"] },
+      "explanation": "Ba số đều có 1 trăm nghìn. So hàng chục nghìn: B có 5, A có 2, C có 0. Vậy 152 000 > 125 000 > 105 000, thứ tự là B, A, C.",
+      "explanationSource": "draft",
+      "topic": "So sánh và sắp xếp số liệu",
+      "sgkLesson": "Bài 14"
+    },
+    {
+      "id": "s03-q23",
+      "stageId": 3,
+      "level": "van_dung",
+      "points": 30,
+      "position": 23,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Chữ số 3 trong số này thuộc hàng nào?",
+        "context": "Một khu bảo tồn ghi nhận có 12 345 678 cây xanh."
+      },
+      "options": [
+        { "id": "a", "text": "Hàng trăm nghìn" },
+        { "id": "b", "text": "Hàng chục nghìn" },
+        { "id": "c", "text": "Hàng nghìn" },
+        { "id": "d", "text": "Hàng trăm" }
+      ],
+      "answer": { "optionId": "a" },
+      "explanation": "Tách lớp: 12 | 345 | 678. Chữ số 3 là chữ số đầu tiên của lớp nghìn, tức là hàng trăm nghìn.",
+      "explanationSource": "draft",
+      "topic": "Xác định hàng của chữ số",
+      "sgkLesson": "Bài 11, Bài 12"
+    },
+    {
+      "id": "s03-q24",
+      "stageId": 3,
+      "level": "van_dung",
+      "points": 30,
+      "position": 24,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Làm tròn số sách đến hàng trăm nghìn, ta được:",
+        "context": "Một thư viện có 750 000 quyển sách."
+      },
+      "options": [
+        { "id": "a", "text": "700 000" },
+        { "id": "b", "text": "750 000" },
+        { "id": "c", "text": "800 000" },
+        { "id": "d", "text": "900 000" }
+      ],
+      "answer": { "optionId": "c" },
+      "explanation": "Chữ số hàng chục nghìn là 5. Khi chữ số này từ 5 trở lên thì làm tròn lên: 7 thành 8 ở hàng trăm nghìn, được 800 000.",
+      "explanationSource": "draft",
+      "topic": "Làm tròn số đến hàng trăm nghìn",
+      "sgkLesson": "Bài 13"
+    },
+    {
+      "id": "s03-q25",
+      "stageId": 3,
+      "level": "van_dung",
+      "points": 30,
+      "position": 25,
+      "type": "numeric",
+      "prompt": {
+        "text": "Viết số đó bằng chữ số.",
+        "context": "Một số gồm:\n• 18 triệu.\n• 205 nghìn.\n• 40 đơn vị."
+      },
+      "fields": [{ "id": "v", "label": "Viết số" }],
+      "answer": { "values": { "v": "18205040" } },
+      "explanation": "Lớp triệu là 18, lớp nghìn là 205, lớp đơn vị là 40 nhưng phải viết đủ ba chữ số thành 040. Ghép lại được 18 205 040.",
+      "explanationSource": "draft",
+      "topic": "Viết số theo hàng và lớp",
+      "sgkLesson": "Bài 11, Bài 12"
+    },
+    {
+      "id": "s03-q26",
+      "stageId": 3,
+      "level": "van_dung",
+      "points": 30,
+      "position": 26,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Địa điểm nào có số người tham gia nhiều nhất?",
+        "context": "Một cuộc thi có số người tham gia ở ba địa điểm:\n• Địa điểm A: 348 000 người.\n• Địa điểm B: 452 000 người.\n• Địa điểm C: 389 000 người."
+      },
+      "options": [
+        { "id": "a", "text": "Địa điểm A" },
+        { "id": "b", "text": "Địa điểm B" },
+        { "id": "c", "text": "Địa điểm C" },
+        { "id": "d", "text": "Ba địa điểm bằng nhau" }
+      ],
+      "answer": { "optionId": "b" },
+      "explanation": "So chữ số hàng trăm nghìn: B có 4, còn A và C có 3. Vậy 452 000 là số lớn nhất, địa điểm B đông người nhất.",
+      "explanationSource": "draft",
+      "topic": "Tổng hợp so sánh số",
+      "sgkLesson": "Bài 13, Bài 14"
+    },
+    {
+      "id": "s03-q27",
+      "stageId": 3,
+      "level": "van_dung_cao",
+      "points": 50,
+      "position": 27,
+      "type": "digit_cards",
+      "prompt": {
+        "text": "Hãy lập số có sáu chữ số lớn nhất có thể.",
+        "context": "Cho sáu thẻ số: 0; 2; 4; 5; 7; 9. Mỗi thẻ chỉ được sử dụng một lần."
+      },
+      "cards": [
+        { "id": "c1", "digit": "0" },
+        { "id": "c2", "digit": "2" },
+        { "id": "c3", "digit": "4" },
+        { "id": "c4", "digit": "5" },
+        { "id": "c5", "digit": "7" },
+        { "id": "c6", "digit": "9" }
+      ],
+      "slots": 6,
+      "answer": { "value": "975420" },
+      "explanation": "Muốn được số lớn nhất, đặt chữ số lớn nhất ở hàng cao nhất rồi giảm dần: 9, 7, 5, 4, 2, 0. Ta được 975 420.",
+      "explanationSource": "draft",
+      "topic": "Lập số từ các chữ số",
+      "sgkLesson": "Bài 10, Bài 14"
+    },
+    {
+      "id": "s03-q28",
+      "stageId": 3,
+      "level": "van_dung_cao",
+      "points": 50,
+      "position": 28,
+      "type": "numeric",
+      "prompt": {
+        "text": "Tìm số có sáu chữ số biết rằng:",
+        "context": "• Chữ số hàng trăm nghìn là 4.\n• Chữ số hàng chục nghìn là 2.\n• Chữ số hàng nghìn là 5.\n• Chữ số hàng trăm là 0.\n• Chữ số hàng chục là 3.\n• Chữ số hàng đơn vị là 8."
+      },
+      "fields": [{ "id": "v", "label": "Số cần tìm" }],
+      "answer": { "values": { "v": "425038" } },
+      "explanation": "Viết các chữ số theo thứ tự từ hàng trăm nghìn đến hàng đơn vị: 4, 2, 5, 0, 3, 8. Ta được 425 038.",
+      "explanationSource": "draft",
+      "topic": "Suy luận về hàng và lớp",
+      "sgkLesson": "Bài 11, Bài 12"
+    },
+    {
+      "id": "s03-q29",
+      "stageId": 3,
+      "level": "van_dung_cao",
+      "points": 50,
+      "position": 29,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Trong các số sau, số nào phù hợp?",
+        "context": "Một số khi làm tròn đến hàng trăm nghìn được 700 000."
+      },
+      "options": [
+        { "id": "a", "text": "642 000" },
+        { "id": "b", "text": "649 000" },
+        { "id": "c", "text": "650 000" },
+        { "id": "d", "text": "751 000" }
+      ],
+      "answer": { "optionId": "c" },
+      "explanation": "Thử làm tròn từng số: 642 000 và 649 000 có hàng chục nghìn là 4 nên làm tròn được 600 000; 751 000 làm tròn được 800 000. Chỉ có 650 000 (hàng chục nghìn là 5) làm tròn lên được 700 000.",
+      "explanationSource": "draft",
+      "topic": "Làm tròn số đến hàng trăm nghìn",
+      "sgkLesson": "Bài 13"
+    },
+    {
+      "id": "s03-q30",
+      "stageId": 3,
+      "level": "van_dung_cao",
+      "points": 50,
+      "position": 30,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Kết quả báo cáo là bao nhiêu?",
+        "context": "Một bảo tàng thống kê số lượt khách tham quan trong bốn tháng:\n• Tháng 1: 548 000 lượt.\n• Tháng 2: 625 000 lượt.\n• Tháng 3: 689 000 lượt.\n• Tháng 4: 612 000 lượt.\nBảo tàng muốn báo cáo số lượt khách của tháng có nhiều khách nhất, làm tròn đến hàng trăm nghìn."
+      },
+      "options": [
+        { "id": "a", "text": "600 000 lượt" },
+        { "id": "b", "text": "650 000 lượt" },
+        { "id": "c", "text": "700 000 lượt" },
+        { "id": "d", "text": "800 000 lượt" }
+      ],
+      "answer": { "optionId": "c" },
+      "explanation": "Bước 1: tháng nhiều khách nhất là tháng 3 với 689 000 lượt. Bước 2: chữ số hàng chục nghìn là 8 ≥ 5 nên làm tròn lên, được 700 000 lượt.",
+      "explanationSource": "draft",
+      "topic": "Tổng hợp hàng, lớp, so sánh và làm tròn",
+      "sgkLesson": "Bài 11, Bài 12, Bài 13, Bài 14"
+    }
+  ]
+}
