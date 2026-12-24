@@ -18,6 +18,7 @@ import type { ChallengeQuestion, QuestionResponse, ReviewExercise } from '../sha
 export const QUESTIONS_PER_STAGE = 30;
 export const LEVEL_COUNTS = { nhan_biet: 8, thong_hieu: 8, van_dung: 10, van_dung_cao: 4 } as const;
 export const TOPIC_COUNT = 13;
+export const LESSON_COUNT = 73;
 
 export interface FileReport {
   file: string;
@@ -190,10 +191,21 @@ export function checkReviewIndexData(data: unknown, file: string, reviewDir: str
   if (ids.length !== TOPIC_COUNT || !ids.every((id, i) => id === i + 1)) {
     errors.push(`cần đủ ${TOPIC_COUNT} chủ đề, đánh số 1–${TOPIC_COUNT}`);
   }
+  const total = topics.reduce((sum, t) => sum + t.lessonCount, 0);
+  if (total !== LESSON_COUNT) errors.push(`tổng số bài là ${total}, cần ${LESSON_COUNT}`);
   for (const t of topics) {
+    if (t.lastLesson - t.firstLesson + 1 !== t.lessonCount) errors.push(`chủ đề ${t.topicId}: lessonCount không khớp khoảng bài`);
     const topicFile = join(reviewDir, `topic-${String(t.topicId).padStart(2, '0')}.json`);
     if (t.available !== existsSync(topicFile)) {
       errors.push(`chủ đề ${t.topicId}: available=${t.available} nhưng file ${existsSync(topicFile) ? 'có' : 'không có'}`);
+      continue;
+    }
+    if (!t.available) continue;
+    const parsed = ReviewTopicSchema.safeParse(readJson(topicFile));
+    const lessonIds = parsed.success ? parsed.data.lessons.map((l) => l.lessonId) : [];
+    const expected = Array.from({ length: t.lessonCount }, (_, i) => t.firstLesson + i);
+    if (lessonIds.join() !== expected.join()) {
+      errors.push(`chủ đề ${t.topicId}: file cần đủ Bài ${t.firstLesson}–${t.lastLesson} theo thứ tự`);
     }
   }
   return { file, items: topics.length, errors };

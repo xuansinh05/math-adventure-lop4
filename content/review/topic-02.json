@@ -1,0 +1,143 @@
+{
+  "topicId": 2,
+  "title": "Góc và đơn vị đo góc",
+  "lessons": [
+    {
+      "lessonId": 7,
+      "title": "Đo góc, đơn vị đo góc",
+      "keyPoints": "- Đơn vị đo góc là **độ**, kí hiệu là $^{\\circ}$.\n- Cách dùng thước đo góc: đặt tâm thước trùng với đỉnh góc, một cạnh của góc đi qua vạch $0^{\\circ}$, đọc số đo tại vạch mà cạnh kia đi qua.\n- Góc vuông có số đo bằng $90^{\\circ}$.",
+      "exercises": [
+        {
+          "id": "b07-e01",
+          "type": "numeric",
+          "prompt": { "text": "Góc vuông có số đo bằng bao nhiêu độ?" },
+          "fields": [{ "id": "v", "label": "Số đo", "suffix": "°" }],
+          "answer": { "values": { "v": "90" } },
+          "guide": "$90^{\\circ}$."
+        },
+        {
+          "id": "b07-e02",
+          "type": "numeric",
+          "prompt": { "text": "Hai kim đồng hồ lúc 3 giờ đúng tạo thành góc bao nhiêu độ?" },
+          "figure": { "kind": "clock", "props": { "hour": 3, "minute": 0 }, "alt": "Đồng hồ chỉ 3 giờ đúng" },
+          "fields": [{ "id": "v", "label": "Số đo", "suffix": "°" }],
+          "answer": { "values": { "v": "90" } },
+          "guide": "$90^{\\circ}$ (góc vuông)."
+        },
+        {
+          "id": "b07-e03",
+          "type": "numeric",
+          "prompt": {
+            "text": "Số đo góc đó là bao nhiêu?",
+            "context": "Khi đo góc đỉnh O, cạnh OA trùng vạch 0° vòng trong, cạnh OB đi qua vạch 60° vòng trong."
+          },
+          "figure": {
+            "kind": "protractor",
+            "props": { "degrees": 60, "vertexLabel": "O", "rayLabels": ["A", "B"] },
+            "alt": "Thước đo góc đặt trên góc AOB, cạnh OA ở vạch 0°, cạnh OB qua vạch 60°"
+          },
+          "fields": [{ "id": "v", "label": "Số đo", "suffix": "°" }],
+          "answer": { "values": { "v": "60" } },
+          "guide": "$60^{\\circ}$."
+        }
+      ]
+    },
+    {
+      "lessonId": 8,
+      "title": "Góc nhọn, góc tù, góc bẹt",
+      "keyPoints": "- **Góc nhọn:** bé hơn góc vuông (số đo $< 90^{\\circ}$).\n- **Góc vuông:** số đo $= 90^{\\circ}$.\n- **Góc tù:** lớn hơn góc vuông và bé hơn góc bẹt ($90^{\\circ} < \\text{số đo} < 180^{\\circ}$).\n- **Góc bẹt:** bằng hai góc vuông (số đo $= 180^{\\circ}$).",
+      "exercises": [
+        {
+          "id": "b08-e01",
+          "type": "classify",
+          "prompt": { "text": "Phân loại các góc có số đo sau:" },
+          "items": [
+            { "id": "i1", "text": "45°" },
+            { "id": "i2", "text": "90°" },
+            { "id": "i3", "text": "120°" },
+            { "id": "i4", "text": "180°" },
+            { "id": "i5", "text": "89°" },
+            { "id": "i6", "text": "95°" }
+          ],
+          "groups": [
+            { "id": "nhon", "label": "Góc nhọn" },
+            { "id": "vuong", "label": "Góc vuông" },
+            { "id": "tu", "label": "Góc tù" },
+            { "id": "bet", "label": "Góc bẹt" }
+          ],
+          "answer": {
+            "assignment": { "i1": "nhon", "i2": "vuong", "i3": "tu", "i4": "bet", "i5": "nhon", "i6": "tu" }
+          },
+          "guide": "Góc nhọn: $45^{\\circ}, 89^{\\circ}$; Góc vuông: $90^{\\circ}$; Góc tù: $120^{\\circ}, 95^{\\circ}$; Góc bẹt: $180^{\\circ}$."
+        },
+        {
+          "id": "b08-e02",
+          "type": "single_choice",
+          "prompt": { "text": "Lúc 6 giờ đúng, kim giờ và kim phút tạo thành góc gì?" },
+          "figure": { "kind": "clock", "props": { "hour": 6, "minute": 0 }, "alt": "Đồng hồ chỉ 6 giờ đúng" },
+          "options": [
+            { "id": "a", "text": "Góc nhọn" },
+            { "id": "b", "text": "Góc vuông" },
+            { "id": "c", "text": "Góc tù" },
+            { "id": "d", "text": "Góc bẹt" }
+          ],
+          "answer": { "optionId": "d" },
+          "guide": "Góc bẹt ($180^{\\circ}$)."
+        },
+        {
+          "id": "b08-e03",
+          "type": "single_choice",
+          "prompt": { "text": "Lúc 4 giờ đúng, kim giờ và kim phút tạo thành góc gì?" },
+          "figure": { "kind": "clock", "props": { "hour": 4, "minute": 0 }, "alt": "Đồng hồ chỉ 4 giờ đúng" },
+          "options": [
+            { "id": "a", "text": "Góc nhọn" },
+            { "id": "b", "text": "Góc vuông" },
+            { "id": "c", "text": "Góc tù" },
+            { "id": "d", "text": "Góc bẹt" }
+          ],
+          "answer": { "optionId": "c" },
+          "guide": "Góc tù ($120^{\\circ}$)."
+        }
+      ]
+    },
+    {
+      "lessonId": 9,
+      "title": "Luyện tập chung",
+      "keyPoints": "- Vận dụng thước đo góc để đo và nhận diện các loại góc (nhọn, vuông, tù, bẹt) trong hình học và thực tế.",
+      "exercises": [
+        {
+          "id": "b09-e01",
+          "type": "numeric",
+          "prompt": {
+            "text": "Trong một hình tam giác có 1 góc vuông và 2 góc nhọn. Tổng số đo 2 góc nhọn đó bằng bao nhiêu độ?"
+          },
+          "fields": [{ "id": "v", "label": "Tổng số đo", "suffix": "°" }],
+          "answer": { "values": { "v": "90" } },
+          "guide": "$90^{\\circ}$ (vì tổng 3 góc tam giác bằng $180^{\\circ}$)."
+        },
+        {
+          "id": "b09-e02",
+          "type": "numeric",
+          "prompt": { "text": "Hình chữ nhật có mấy góc vuông?" },
+          "fields": [{ "id": "v", "label": "Số góc vuông", "suffix": "góc" }],
+          "answer": { "values": { "v": "4" } },
+          "guide": "$4$ góc vuông."
+        },
+        {
+          "id": "b09-e03",
+          "type": "ordering",
+          "prompt": { "text": "Sắp xếp các góc theo thứ tự số đo tăng dần:" },
+          "orderLabel": "Số đo tăng dần",
+          "items": [
+            { "id": "tu", "text": "Góc tù" },
+            { "id": "nhon", "text": "Góc nhọn" },
+            { "id": "bet", "text": "Góc bẹt" },
+            { "id": "vuong", "text": "Góc vuông" }
+          ],
+          "answer": { "order": ["nhon", "vuong", "tu", "bet"] },
+          "guide": "Góc nhọn $<$ Góc vuông $<$ Góc tù $<$ Góc bẹt."
+        }
+      ]
+    }
+  ]
+}

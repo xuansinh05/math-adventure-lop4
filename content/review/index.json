@@ -1,0 +1,17 @@
+{
+  "topics": [
+    { "topicId": 1, "title": "Ôn tập và bổ sung", "firstLesson": 1, "lastLesson": 6, "lessonCount": 6, "available": true },
+    { "topicId": 2, "title": "Góc và đơn vị đo góc", "firstLesson": 7, "lastLesson": 9, "lessonCount": 3, "available": true },
+    { "topicId": 3, "title": "Số có nhiều chữ số", "firstLesson": 10, "lastLesson": 16, "lessonCount": 7, "available": false },
+    { "topicId": 4, "title": "Một số đơn vị đo đại lượng", "firstLesson": 17, "lastLesson": 21, "lessonCount": 5, "available": false },
+    { "topicId": 5, "title": "Phép cộng và phép trừ", "firstLesson": 22, "lastLesson": 26, "lessonCount": 5, "available": false },
+    { "topicId": 6, "title": "Đường thẳng vuông góc. Đường thẳng song song", "firstLesson": 27, "lastLesson": 32, "lessonCount": 6, "available": false },
+    { "topicId": 7, "title": "Ôn tập học kì 1", "firstLesson": 33, "lastLesson": 37, "lessonCount": 5, "available": false },
+    { "topicId": 8, "title": "Phép nhân và phép chia", "firstLesson": 38, "lastLesson": 48, "lessonCount": 11, "available": false },
+    { "topicId": 9, "title": "Làm quen với yếu tố thống kê, xác suất", "firstLesson": 49, "lastLesson": 52, "lessonCount": 4, "available": false },
+    { "topicId": 10, "title": "Phân số", "firstLesson": 53, "lastLesson": 59, "lessonCount": 7, "available": false },
+    { "topicId": 11, "title": "Phép cộng, phép trừ phân số", "firstLesson": 60, "lastLesson": 62, "lessonCount": 3, "available": false },
+    { "topicId": 12, "title": "Phép nhân, phép chia phân số", "firstLesson": 63, "lastLesson": 66, "lessonCount": 4, "available": false },
+    { "topicId": 13, "title": "Ôn tập cuối năm", "firstLesson": 67, "lastLesson": 73, "lessonCount": 7, "available": false }
+  ]
+}
