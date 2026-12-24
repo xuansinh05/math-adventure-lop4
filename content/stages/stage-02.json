@@ -1,0 +1,723 @@
+{
+  "stageId": 2,
+  "title": "Góc kỳ diệu",
+  "badgeTitle": "NHÀ THÁM HIỂM GÓC HỌC",
+  "intro": "Thành phố của những tia sáng đang chờ em. Hãy nhận biết và đo các góc thật chính xác!",
+  "questions": [
+    {
+      "id": "s02-q01",
+      "stageId": 2,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 1,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Trong giờ học Toán, cô giáo yêu cầu học sinh đo một góc trên bảng. Học sinh cần sử dụng dụng cụ nào?"
+      },
+      "options": [
+        { "id": "a", "text": "Thước thẳng" },
+        { "id": "b", "text": "Thước dây" },
+        { "id": "c", "text": "Thước đo góc" },
+        { "id": "d", "text": "Cân đồng hồ" }
+      ],
+      "answer": { "optionId": "c" },
+      "explanation": "Thước đo góc là dụng cụ dùng để đo số đo của góc.",
+      "explanationSource": "original",
+      "topic": "Dụng cụ đo góc",
+      "sgkLesson": "Bài 7"
+    },
+    {
+      "id": "s02-q02",
+      "stageId": 2,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 2,
+      "type": "single_choice",
+      "prompt": { "text": "Đơn vị dùng để đo góc là:" },
+      "options": [
+        { "id": "a", "text": "Mét" },
+        { "id": "b", "text": "Ki-lô-gam" },
+        { "id": "c", "text": "Độ" },
+        { "id": "d", "text": "Xăng-ti-mét" }
+      ],
+      "answer": { "optionId": "c" },
+      "explanation": "Độ là đơn vị dùng để đo góc, được ký hiệu là °.",
+      "explanationSource": "original",
+      "topic": "Đơn vị đo góc",
+      "sgkLesson": "Bài 7"
+    },
+    {
+      "id": "s02-q03",
+      "stageId": 2,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 3,
+      "type": "single_choice",
+      "prompt": { "text": "Trong các hình sau, hình nào có hai cạnh chung một đỉnh tạo thành một góc?" },
+      "options": [
+        { "id": "a", "text": "Hình tròn", "figure": { "kind": "shapes", "props": { "shape": "circle" } } },
+        {
+          "id": "b",
+          "text": "Hai đoạn thẳng có chung một đầu mút",
+          "figure": { "kind": "angle", "props": { "degrees": 60, "showArc": false } }
+        },
+        {
+          "id": "c",
+          "text": "Một đường cong khép kín",
+          "figure": { "kind": "shapes", "props": { "shape": "closed-curve" } }
+        },
+        {
+          "id": "d",
+          "text": "Hai đoạn thẳng rời nhau",
+          "figure": { "kind": "shapes", "props": { "shape": "separate-segments" } }
+        }
+      ],
+      "answer": { "optionId": "b" },
+      "explanation": "Hai cạnh có chung một đỉnh tạo thành một góc.",
+      "explanationSource": "original",
+      "topic": "Nhận biết góc",
+      "sgkLesson": "Bài 7"
+    },
+    {
+      "id": "s02-q04",
+      "stageId": 2,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 4,
+      "type": "single_choice",
+      "prompt": { "text": "Cho góc xOy. Đỉnh của góc là điểm nào?" },
+      "figure": {
+        "kind": "angle",
+        "props": { "degrees": 60, "vertexLabel": "O", "rayLabels": ["x", "y"], "showArc": true },
+        "alt": "Góc xOy có đỉnh O, hai cạnh Ox và Oy"
+      },
+      "options": [
+        { "id": "a", "text": "Điểm x" },
+        { "id": "b", "text": "Điểm y" },
+        { "id": "c", "text": "Điểm O" },
+        { "id": "d", "text": "Điểm nằm ngoài hình" }
+      ],
+      "answer": { "optionId": "c" },
+      "explanation": "Điểm O là điểm chung của hai cạnh Ox và Oy nên được gọi là đỉnh của góc.",
+      "explanationSource": "original",
+      "topic": "Đỉnh của góc",
+      "sgkLesson": "Bài 7"
+    },
+    {
+      "id": "s02-q05",
+      "stageId": 2,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 5,
+      "type": "single_choice",
+      "prompt": { "text": "Góc có số đo 90° được gọi là:" },
+      "figure": {
+        "kind": "angle",
+        "props": { "degrees": 90, "showArc": true },
+        "alt": "Một góc có số đo 90°"
+      },
+      "options": [
+        { "id": "a", "text": "Góc nhọn" },
+        { "id": "b", "text": "Góc vuông" },
+        { "id": "c", "text": "Góc tù" },
+        { "id": "d", "text": "Góc bẹt" }
+      ],
+      "answer": { "optionId": "b" },
+      "explanation": "Góc có số đo đúng 90° là góc vuông, giống như góc ở mép quyển vở hay góc bảng.",
+      "explanationSource": "draft",
+      "topic": "Nhận biết góc vuông",
+      "sgkLesson": "Bài 8"
+    },
+    {
+      "id": "s02-q06",
+      "stageId": 2,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 6,
+      "type": "single_choice",
+      "prompt": { "text": "Góc có số đo 60° được gọi là:" },
+      "options": [
+        { "id": "a", "text": "Góc nhọn" },
+        { "id": "b", "text": "Góc vuông" },
+        { "id": "c", "text": "Góc tù" },
+        { "id": "d", "text": "Góc bẹt" }
+      ],
+      "answer": { "optionId": "a" },
+      "explanation": "Góc bé hơn góc vuông (bé hơn 90°) là góc nhọn. 60° bé hơn 90° nên là góc nhọn.",
+      "explanationSource": "draft",
+      "topic": "Nhận biết góc nhọn",
+      "sgkLesson": "Bài 8"
+    },
+    {
+      "id": "s02-q07",
+      "stageId": 2,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 7,
+      "type": "single_choice",
+      "prompt": { "text": "Góc có số đo 120° được gọi là:" },
+      "options": [
+        { "id": "a", "text": "Góc nhọn" },
+        { "id": "b", "text": "Góc vuông" },
+        { "id": "c", "text": "Góc tù" },
+        { "id": "d", "text": "Góc bẹt" }
+      ],
+      "answer": { "optionId": "c" },
+      "explanation": "Góc lớn hơn góc vuông nhưng bé hơn góc bẹt là góc tù. 120° lớn hơn 90° và bé hơn 180° nên là góc tù.",
+      "explanationSource": "draft",
+      "topic": "Nhận biết góc tù",
+      "sgkLesson": "Bài 8"
+    },
+    {
+      "id": "s02-q08",
+      "stageId": 2,
+      "level": "nhan_biet",
+      "points": 10,
+      "position": 8,
+      "type": "single_choice",
+      "prompt": { "text": "Hình nào dưới đây biểu diễn góc bẹt?" },
+      "options": [
+        { "id": "a", "text": "Góc 60°", "figure": { "kind": "angle", "props": { "degrees": 60, "showArc": true } } },
+        { "id": "b", "text": "Góc 90°", "figure": { "kind": "angle", "props": { "degrees": 90, "showArc": true } } },
+        { "id": "c", "text": "Góc 120°", "figure": { "kind": "angle", "props": { "degrees": 120, "showArc": true } } },
+        { "id": "d", "text": "Góc 180°", "figure": { "kind": "angle", "props": { "degrees": 180, "showArc": true } } }
+      ],
+      "answer": { "optionId": "d" },
+      "explanation": "Góc bẹt có số đo 180°, hai cạnh nằm trên cùng một đường thẳng và ngược hướng nhau.",
+      "explanationSource": "original",
+      "topic": "Nhận biết góc bẹt",
+      "sgkLesson": "Bài 8"
+    },
+    {
+      "id": "s02-q09",
+      "stageId": 2,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 9,
+      "type": "matching",
+      "prompt": { "text": "Ghép mỗi số đo với tên gọi thích hợp:" },
+      "left": [
+        { "id": "l1", "text": "60°", "figure": { "kind": "angle", "props": { "degrees": 60, "showArc": true } } },
+        { "id": "l2", "text": "90°", "figure": { "kind": "angle", "props": { "degrees": 90, "showArc": true } } },
+        { "id": "l3", "text": "120°", "figure": { "kind": "angle", "props": { "degrees": 120, "showArc": true } } },
+        { "id": "l4", "text": "180°", "figure": { "kind": "angle", "props": { "degrees": 180, "showArc": true } } }
+      ],
+      "right": [
+        { "id": "r1", "text": "Góc tù" },
+        { "id": "r2", "text": "Góc nhọn" },
+        { "id": "r3", "text": "Góc bẹt" },
+        { "id": "r4", "text": "Góc vuông" }
+      ],
+      "answer": {
+        "pairs": [
+          { "leftId": "l1", "rightId": "r2" },
+          { "leftId": "l2", "rightId": "r4" },
+          { "leftId": "l3", "rightId": "r1" },
+          { "leftId": "l4", "rightId": "r3" }
+        ]
+      },
+      "explanation": "So với góc vuông 90°: bé hơn là góc nhọn (60°), bằng là góc vuông (90°), lớn hơn nhưng chưa thẳng hàng là góc tù (120°), hai cạnh thẳng hàng là góc bẹt (180°).",
+      "explanationSource": "draft",
+      "topic": "Ghép số đo với tên gọi góc",
+      "sgkLesson": "Bài 8"
+    },
+    {
+      "id": "s02-q10",
+      "stageId": 2,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 10,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Hình nào có độ mở lớn nhất?",
+        "context": "Quan sát ba hình góc có số đo lần lượt là 60°, 90° và 120°."
+      },
+      "options": [
+        { "id": "a", "text": "Hình góc 60°", "figure": { "kind": "angle", "props": { "degrees": 60, "showArc": true } } },
+        { "id": "b", "text": "Hình góc 90°", "figure": { "kind": "angle", "props": { "degrees": 90, "showArc": true } } },
+        { "id": "c", "text": "Hình góc 120°", "figure": { "kind": "angle", "props": { "degrees": 120, "showArc": true } } },
+        { "id": "d", "text": "Ba hình có độ mở bằng nhau" }
+      ],
+      "answer": { "optionId": "c" },
+      "explanation": "Số đo góc càng lớn thì hai cạnh mở càng rộng. Trong 60°, 90°, 120° thì 120° lớn nhất.",
+      "explanationSource": "draft",
+      "topic": "So sánh độ mở của góc",
+      "sgkLesson": "Bài 8"
+    },
+    {
+      "id": "s02-q11",
+      "stageId": 2,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 11,
+      "type": "single_choice",
+      "prompt": { "text": "Trong bốn hình góc sau, hình nào thể hiện góc nhọn?" },
+      "options": [
+        { "id": "a", "text": "Hình góc 60°", "figure": { "kind": "angle", "props": { "degrees": 60, "showArc": true } } },
+        { "id": "b", "text": "Hình góc 90°", "figure": { "kind": "angle", "props": { "degrees": 90, "showArc": true } } },
+        { "id": "c", "text": "Hình góc 120°", "figure": { "kind": "angle", "props": { "degrees": 120, "showArc": true } } },
+        { "id": "d", "text": "Hình góc 180°", "figure": { "kind": "angle", "props": { "degrees": 180, "showArc": true } } }
+      ],
+      "answer": { "optionId": "a" },
+      "explanation": "Góc nhọn là góc bé hơn góc vuông. Chỉ có góc 60° bé hơn 90°.",
+      "explanationSource": "draft",
+      "topic": "Phân loại góc qua hình vẽ",
+      "sgkLesson": "Bài 8"
+    },
+    {
+      "id": "s02-q12",
+      "stageId": 2,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 12,
+      "type": "numeric",
+      "prompt": {
+        "text": "Số đo góc xOy là bao nhiêu?",
+        "context": "Quan sát hình góc xOy được đo bằng thước đo góc. Một cạnh trùng với vạch 0°, cạnh còn lại đi qua vạch 60°."
+      },
+      "figure": {
+        "kind": "protractor",
+        "props": { "degrees": 60, "vertexLabel": "O", "rayLabels": ["x", "y"] },
+        "alt": "Thước đo góc đặt trên góc xOy, một cạnh ở vạch 0°, cạnh kia qua vạch 60°"
+      },
+      "fields": [{ "id": "v", "label": "Số đo góc xOy", "suffix": "°" }],
+      "answer": { "values": { "v": "60" } },
+      "explanation": "Khi một cạnh trùng vạch 0°, số đo của góc chính là vạch mà cạnh còn lại đi qua. Cạnh Oy đi qua vạch 60° nên góc xOy bằng 60°.",
+      "explanationSource": "draft",
+      "topic": "Đọc số đo góc",
+      "sgkLesson": "Bài 7"
+    },
+    {
+      "id": "s02-q13",
+      "stageId": 2,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 13,
+      "type": "true_false",
+      "prompt": { "text": "Xác định các phát biểu sau đúng hay sai:" },
+      "statements": [
+        { "id": "a", "text": "a) Góc 60° là góc nhọn." },
+        { "id": "b", "text": "b) Góc 90° là góc vuông." },
+        { "id": "c", "text": "c) Góc 120° là góc bẹt." },
+        { "id": "d", "text": "d) Góc 180° là góc bẹt." }
+      ],
+      "answer": { "values": { "a": true, "b": true, "c": false, "d": true } },
+      "explanation": "Góc bẹt phải bằng 180°. Góc 120° lớn hơn góc vuông nhưng bé hơn góc bẹt, nên là góc tù chứ không phải góc bẹt.",
+      "explanationSource": "draft",
+      "topic": "Phân biệt các loại góc",
+      "sgkLesson": "Bài 8"
+    },
+    {
+      "id": "s02-q14",
+      "stageId": 2,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 14,
+      "type": "ordering",
+      "prompt": { "text": "Sắp xếp các góc sau theo thứ tự từ bé đến lớn:" },
+      "orderLabel": "Từ bé đến lớn",
+      "items": [
+        { "id": "a", "text": "120°" },
+        { "id": "b", "text": "60°" },
+        { "id": "c", "text": "180°" },
+        { "id": "d", "text": "90°" }
+      ],
+      "answer": { "order": ["b", "d", "a", "c"] },
+      "explanation": "So sánh các số đo như so sánh số: 60 < 90 < 120 < 180. Thứ tự là góc nhọn, góc vuông, góc tù, góc bẹt.",
+      "explanationSource": "draft",
+      "topic": "So sánh số đo góc",
+      "sgkLesson": "Bài 8"
+    },
+    {
+      "id": "s02-q15",
+      "stageId": 2,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 15,
+      "type": "single_choice",
+      "prompt": { "text": "Khi đo một góc bằng thước đo góc, cách đặt thước nào đúng?" },
+      "options": [
+        { "id": "a", "text": "Tâm thước trùng với đỉnh góc, vạch 0° trùng với một cạnh góc" },
+        { "id": "b", "text": "Tâm thước đặt ở giữa một cạnh góc" },
+        { "id": "c", "text": "Đặt thước ở vị trí bất kỳ" },
+        { "id": "d", "text": "Chỉ cần đặt mép thước đi qua đỉnh góc" }
+      ],
+      "answer": { "optionId": "a" },
+      "explanation": "Muốn đo đúng, đặt tâm thước đúng vào đỉnh góc và cho vạch 0° nằm trên một cạnh. Sau đó đọc vạch mà cạnh còn lại đi qua.",
+      "explanationSource": "draft",
+      "topic": "Cách sử dụng thước đo góc",
+      "sgkLesson": "Bài 7"
+    },
+    {
+      "id": "s02-q16",
+      "stageId": 2,
+      "level": "thong_hieu",
+      "points": 20,
+      "position": 16,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Một chiếc đồng hồ đang chỉ đúng 3 giờ. Góc nhỏ hơn tạo bởi kim giờ và kim phút là:"
+      },
+      "figure": {
+        "kind": "clock",
+        "props": { "hour": 3, "minute": 0 },
+        "alt": "Đồng hồ chỉ 3 giờ đúng"
+      },
+      "options": [
+        { "id": "a", "text": "Góc nhọn" },
+        { "id": "b", "text": "Góc vuông" },
+        { "id": "c", "text": "Góc tù" },
+        { "id": "d", "text": "Góc bẹt" }
+      ],
+      "answer": { "optionId": "b" },
+      "explanation": "Lúc 3 giờ, kim phút chỉ số 12 và kim giờ chỉ số 3. Hai kim tạo thành một góc vuông, giống góc của tờ giấy.",
+      "explanationSource": "draft",
+      "topic": "Nhận biết góc qua đồ vật",
+      "sgkLesson": "Bài 8, Bài 9"
+    },
+    {
+      "id": "s02-q17",
+      "stageId": 2,
+      "level": "van_dung",
+      "points": 30,
+      "position": 17,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Góc đó thuộc loại nào?",
+        "context": "Trong giờ ra chơi, Minh mở cửa lớp học. Cánh cửa tạo với vị trí đóng một góc 120°."
+      },
+      "figure": {
+        "kind": "angle",
+        "props": { "degrees": 120, "showArc": true },
+        "alt": "Cánh cửa mở tạo với vị trí đóng một góc 120°"
+      },
+      "options": [
+        { "id": "a", "text": "Góc nhọn" },
+        { "id": "b", "text": "Góc vuông" },
+        { "id": "c", "text": "Góc tù" },
+        { "id": "d", "text": "Góc bẹt" }
+      ],
+      "answer": { "optionId": "c" },
+      "explanation": "120° lớn hơn góc vuông 90° nhưng bé hơn góc bẹt 180°, nên góc mở của cánh cửa là góc tù.",
+      "explanationSource": "draft",
+      "topic": "Nhận biết góc trong cuộc sống",
+      "sgkLesson": "Bài 8, Bài 9"
+    },
+    {
+      "id": "s02-q18",
+      "stageId": 2,
+      "level": "van_dung",
+      "points": 30,
+      "position": 18,
+      "type": "numeric",
+      "prompt": {
+        "text": "Số đo góc Lan đọc được là bao nhiêu?",
+        "context": "Lan dùng thước đo góc để đo góc tạo bởi hai cạnh của một quyển sách đang mở. Một cạnh trùng với vạch 0°, cạnh còn lại đi qua vạch 90°."
+      },
+      "figure": {
+        "kind": "protractor",
+        "props": { "degrees": 90 },
+        "alt": "Thước đo góc, một cạnh ở vạch 0°, cạnh kia qua vạch 90°"
+      },
+      "fields": [{ "id": "v", "label": "Số đo góc", "suffix": "°" }],
+      "answer": { "values": { "v": "90" } },
+      "explanation": "Một cạnh nằm ở vạch 0° nên chỉ cần đọc vạch của cạnh còn lại: 90°. Đó là một góc vuông.",
+      "explanationSource": "draft",
+      "topic": "Thực hành đo góc",
+      "sgkLesson": "Bài 7"
+    },
+    {
+      "id": "s02-q19",
+      "stageId": 2,
+      "level": "van_dung",
+      "points": 30,
+      "position": 19,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Mỗi góc của khung ảnh là:",
+        "context": "Một khung ảnh hình chữ nhật có bốn góc ở bốn đỉnh."
+      },
+      "figure": {
+        "kind": "shapes",
+        "props": { "shape": "rectangle", "label": "Khung ảnh" },
+        "alt": "Khung ảnh hình chữ nhật"
+      },
+      "options": [
+        { "id": "a", "text": "Góc nhọn" },
+        { "id": "b", "text": "Góc vuông" },
+        { "id": "c", "text": "Góc tù" },
+        { "id": "d", "text": "Góc bẹt" }
+      ],
+      "answer": { "optionId": "b" },
+      "explanation": "Hình chữ nhật có bốn góc đều là góc vuông. Em có thể dùng ê-ke để kiểm tra từng góc.",
+      "explanationSource": "draft",
+      "topic": "Nhận biết góc qua đồ vật",
+      "sgkLesson": "Bài 8, Bài 9"
+    },
+    {
+      "id": "s02-q20",
+      "stageId": 2,
+      "level": "van_dung",
+      "points": 30,
+      "position": 20,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Hình nào biểu diễn góc bẹt tại điểm giữa của thước?",
+        "context": "Trong giờ học thủ công, Mai đặt một chiếc thước thẳng trên bàn."
+      },
+      "options": [
+        { "id": "a", "text": "Hình góc 60°", "figure": { "kind": "angle", "props": { "degrees": 60, "showArc": true } } },
+        { "id": "b", "text": "Hình góc 90°", "figure": { "kind": "angle", "props": { "degrees": 90, "showArc": true } } },
+        { "id": "c", "text": "Hình góc 120°", "figure": { "kind": "angle", "props": { "degrees": 120, "showArc": true } } },
+        { "id": "d", "text": "Hình góc 180°", "figure": { "kind": "angle", "props": { "degrees": 180, "showArc": true } } }
+      ],
+      "answer": { "optionId": "d" },
+      "explanation": "Chiếc thước thẳng giống một đường thẳng. Tại điểm giữa, hai nửa thước nằm thẳng hàng và ngược hướng nhau, tạo thành góc bẹt 180°.",
+      "explanationSource": "draft",
+      "topic": "Nhận biết góc bẹt trong thực tế",
+      "sgkLesson": "Bài 8, Bài 9"
+    },
+    {
+      "id": "s02-q21",
+      "stageId": 2,
+      "level": "van_dung",
+      "points": 30,
+      "position": 21,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Quạt của bạn nào mở rộng hơn?",
+        "context": "Hai bạn cùng làm quạt giấy:\n• Quạt của An mở một góc 60°.\n• Quạt của Bình mở một góc 120°."
+      },
+      "options": [
+        { "id": "a", "text": "Quạt của An" },
+        { "id": "b", "text": "Quạt của Bình" },
+        { "id": "c", "text": "Hai quạt mở rộng bằng nhau" },
+        { "id": "d", "text": "Không thể xác định" }
+      ],
+      "answer": { "optionId": "b" },
+      "explanation": "Góc có số đo lớn hơn thì mở rộng hơn. 120° > 60° nên quạt của Bình mở rộng hơn.",
+      "explanationSource": "draft",
+      "topic": "So sánh độ mở trong thực tế",
+      "sgkLesson": "Bài 8, Bài 9"
+    },
+    {
+      "id": "s02-q22",
+      "stageId": 2,
+      "level": "van_dung",
+      "points": 30,
+      "position": 22,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Học sinh cần ghi kết quả nào?",
+        "context": "Trong giờ thực hành, cô giáo yêu cầu học sinh đo một góc trong hình vẽ. Một cạnh của góc trùng với vạch 0° trên thước đo góc. Cạnh còn lại đi qua vạch 120°."
+      },
+      "figure": {
+        "kind": "protractor",
+        "props": { "degrees": 120 },
+        "alt": "Thước đo góc, một cạnh ở vạch 0°, cạnh kia qua vạch 120°"
+      },
+      "options": [
+        { "id": "a", "text": "60°" },
+        { "id": "b", "text": "90°" },
+        { "id": "c", "text": "120°" },
+        { "id": "d", "text": "180°" }
+      ],
+      "answer": { "optionId": "c" },
+      "explanation": "Cạnh thứ nhất ở vạch 0° nên số đo góc là vạch mà cạnh thứ hai đi qua, tức là 120°.",
+      "explanationSource": "draft",
+      "topic": "Đọc số đo trên thước",
+      "sgkLesson": "Bài 7"
+    },
+    {
+      "id": "s02-q23",
+      "stageId": 2,
+      "level": "van_dung",
+      "points": 30,
+      "position": 23,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Góc đó là:",
+        "context": "Một chiếc kéo đang mở tạo thành góc 60° giữa hai lưỡi kéo."
+      },
+      "figure": {
+        "kind": "angle",
+        "props": { "degrees": 60, "showArc": true },
+        "alt": "Hai lưỡi kéo mở tạo thành góc 60°"
+      },
+      "options": [
+        { "id": "a", "text": "Góc nhọn" },
+        { "id": "b", "text": "Góc vuông" },
+        { "id": "c", "text": "Góc tù" },
+        { "id": "d", "text": "Góc bẹt" }
+      ],
+      "answer": { "optionId": "a" },
+      "explanation": "60° bé hơn góc vuông 90° nên góc giữa hai lưỡi kéo là góc nhọn.",
+      "explanationSource": "draft",
+      "topic": "Nhận biết góc trong đồ dùng",
+      "sgkLesson": "Bài 8, Bài 9"
+    },
+    {
+      "id": "s02-q24",
+      "stageId": 2,
+      "level": "van_dung",
+      "points": 30,
+      "position": 24,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Nếu muốn cửa sổ mở rộng nhất, bạn nên chọn mức nào?",
+        "context": "Một bạn đang điều chỉnh độ mở của cửa sổ. Bạn có thể chọn ba mức:\n• Mức 1: 60°.\n• Mức 2: 90°.\n• Mức 3: 120°."
+      },
+      "options": [
+        { "id": "a", "text": "Mức 1" },
+        { "id": "b", "text": "Mức 2" },
+        { "id": "c", "text": "Mức 3" },
+        { "id": "d", "text": "Cả ba mức như nhau" }
+      ],
+      "answer": { "optionId": "c" },
+      "explanation": "So sánh ba số đo: 60° < 90° < 120°. Mức 3 có góc lớn nhất nên cửa sổ mở rộng nhất.",
+      "explanationSource": "draft",
+      "topic": "So sánh độ mở",
+      "sgkLesson": "Bài 8, Bài 9"
+    },
+    {
+      "id": "s02-q25",
+      "stageId": 2,
+      "level": "van_dung",
+      "points": 30,
+      "position": 25,
+      "type": "single_choice",
+      "prompt": { "text": "Trong các hình ảnh sau, hình nào thể hiện góc vuông?" },
+      "options": [
+        { "id": "a", "text": "Góc của quyển vở hình chữ nhật" },
+        { "id": "b", "text": "Góc mở của chiếc quạt giấy 60°" },
+        { "id": "c", "text": "Góc mở của cánh cửa 120°" },
+        { "id": "d", "text": "Góc bẹt 180°" }
+      ],
+      "answer": { "optionId": "a" },
+      "explanation": "Mọi góc của hình chữ nhật đều là góc vuông, nên góc của quyển vở là góc vuông. 60° là góc nhọn, 120° là góc tù, 180° là góc bẹt.",
+      "explanationSource": "draft",
+      "topic": "Nhận biết góc vuông trong đồ vật",
+      "sgkLesson": "Bài 8, Bài 9"
+    },
+    {
+      "id": "s02-q26",
+      "stageId": 2,
+      "level": "van_dung",
+      "points": 30,
+      "position": 26,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Hình ảnh nào có góc tù?",
+        "context": "Một bạn quan sát bốn hình ảnh:\n1. Quyển sách hình chữ nhật.\n2. Chiếc quạt mở 120°.\n3. Chiếc kéo mở 60°.\n4. Hình góc bẹt 180°."
+      },
+      "options": [
+        { "id": "a", "text": "Chỉ hình 1" },
+        { "id": "b", "text": "Chỉ hình 2" },
+        { "id": "c", "text": "Hình 2 và hình 4" },
+        { "id": "d", "text": "Hình 1 và hình 3" }
+      ],
+      "answer": { "optionId": "b" },
+      "explanation": "Góc tù lớn hơn 90° và bé hơn 180°. Chỉ có chiếc quạt mở 120° (hình 2) thỏa mãn; hình 4 là góc bẹt, không phải góc tù.",
+      "explanationSource": "draft",
+      "topic": "Phân loại góc trong thực tế",
+      "sgkLesson": "Bài 8, Bài 9"
+    },
+    {
+      "id": "s02-q27",
+      "stageId": 2,
+      "level": "van_dung_cao",
+      "points": 50,
+      "position": 27,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Nhận xét nào đúng?",
+        "context": "Bạn Nam đo một góc trong hình vẽ được 120°. Nhưng Nam lại ghi kết quả đó là góc vuông."
+      },
+      "figure": {
+        "kind": "angle",
+        "props": { "degrees": 120, "showArc": true },
+        "alt": "Góc có số đo 120°"
+      },
+      "options": [
+        { "id": "a", "text": "Nam làm đúng" },
+        { "id": "b", "text": "Nam nhầm góc tù với góc vuông" },
+        { "id": "c", "text": "Nam nhầm góc nhọn với góc bẹt" },
+        { "id": "d", "text": "Không thể xác định" }
+      ],
+      "answer": { "optionId": "b" },
+      "explanation": "Góc vuông phải đúng 90°. Góc 120° lớn hơn 90° nên là góc tù, vậy Nam đã nhầm góc tù thành góc vuông.",
+      "explanationSource": "draft",
+      "topic": "Phân tích và phát hiện lỗi",
+      "sgkLesson": "Bài 7, Bài 8"
+    },
+    {
+      "id": "s02-q28",
+      "stageId": 2,
+      "level": "van_dung_cao",
+      "points": 50,
+      "position": 28,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Góc nào vừa lớn hơn góc vuông, vừa không phải góc bẹt?",
+        "context": "Trong bốn góc có số đo: 60°; 90°; 120°; 180°."
+      },
+      "options": [
+        { "id": "a", "text": "60°" },
+        { "id": "b", "text": "90°" },
+        { "id": "c", "text": "120°" },
+        { "id": "d", "text": "180°" }
+      ],
+      "answer": { "optionId": "c" },
+      "explanation": "Lớn hơn góc vuông (90°) có 120° và 180°. Bỏ góc bẹt 180° thì còn lại 120°.",
+      "explanationSource": "draft",
+      "topic": "Phân loại góc theo nhiều điều kiện",
+      "sgkLesson": "Bài 8, Bài 9"
+    },
+    {
+      "id": "s02-q29",
+      "stageId": 2,
+      "level": "van_dung_cao",
+      "points": 50,
+      "position": 29,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Bạn nào mở sách rộng nhất?",
+        "context": "Ba bạn cùng mở sách để đọc:\n• An mở sách tạo thành góc 60°.\n• Bình mở sách tạo thành góc 90°.\n• Chi mở sách tạo thành góc 120°."
+      },
+      "options": [
+        { "id": "a", "text": "An" },
+        { "id": "b", "text": "Bình" },
+        { "id": "c", "text": "Chi" },
+        { "id": "d", "text": "Cả ba bạn mở như nhau" }
+      ],
+      "answer": { "optionId": "c" },
+      "explanation": "Góc mở càng lớn thì sách mở càng rộng. 120° là số đo lớn nhất nên Chi mở sách rộng nhất.",
+      "explanationSource": "draft",
+      "topic": "So sánh và lựa chọn theo tình huống",
+      "sgkLesson": "Bài 8, Bài 9"
+    },
+    {
+      "id": "s02-q30",
+      "stageId": 2,
+      "level": "van_dung_cao",
+      "points": 50,
+      "position": 30,
+      "type": "single_choice",
+      "prompt": {
+        "text": "Có bao nhiêu đồ vật trong danh sách có góc vuông?",
+        "context": "Trong một hoạt động trải nghiệm, học sinh được giao nhiệm vụ tìm các đồ vật có góc vuông trong lớp học. Các đồ vật được gợi ý:\n• Quyển sách hình chữ nhật.\n• Mặt bàn hình chữ nhật.\n• Chiếc quạt giấy mở 120°.\n• Chiếc kéo mở 60°."
+      },
+      "options": [
+        { "id": "a", "text": "1 đồ vật" },
+        { "id": "b", "text": "2 đồ vật" },
+        { "id": "c", "text": "3 đồ vật" },
+        { "id": "d", "text": "4 đồ vật" }
+      ],
+      "answer": { "optionId": "b" },
+      "explanation": "Quyển sách và mặt bàn đều là hình chữ nhật nên có góc vuông. Quạt mở 120° là góc tù, kéo mở 60° là góc nhọn. Vậy có 2 đồ vật.",
+      "explanationSource": "draft",
+      "topic": "Tổng hợp nhận biết, phân loại và vận dụng",
+      "sgkLesson": "Bài 7, Bài 8, Bài 9"
+    }
+  ]
+}
