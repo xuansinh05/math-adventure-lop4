@@ -2,7 +2,7 @@ import type { StageSummary } from '../shared/api';
 import { emptyProgress, stageStatus, type ProgressSnapshot } from '../shared/rules/progress';
 import { passThreshold } from '../shared/rules/scoring';
 import { STAGES } from '../shared/stages';
-import type { Repository } from './repo/types';
+import type { AttemptRecord, Repository } from './repo/types';
 
 /** Số câu dự kiến của một chặng khi chưa có nội dung. */
 export const DEFAULT_QUESTION_COUNT = 30;
@@ -10,6 +10,7 @@ export const DEFAULT_QUESTION_COUNT = 30;
 export interface StudentProgress {
   progress: Map<number, ProgressSnapshot>;
   stages: StageSummary[];
+  inProgress: AttemptRecord[];
 }
 
 export async function loadStudentProgress(repo: Repository, studentId: string): Promise<StudentProgress> {
@@ -38,7 +39,7 @@ export async function loadStudentProgress(repo: Repository, studentId: string): 
       hasInProgress: openAttempts.has(stage.id),
     };
   });
-  return { progress, stages };
+  return { progress, stages, inProgress };
 }
 
 export function currentStageId(stages: readonly StageSummary[]): number | null {

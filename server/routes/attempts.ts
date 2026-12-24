@@ -38,8 +38,11 @@ export function createAttemptRoutes() {
       return fail(c, 400, 'Câu hỏi này không thuộc lượt làm bài của em.', 'QUESTION_NOT_IN_ATTEMPT');
     }
     const { repo, grade, now } = c.get('deps');
-    const [question] = await repo.getQuestions([questionId]);
+    const [[question], before] = await Promise.all([repo.getQuestions([questionId]), repo.listAnswers(attempt.id)]);
     if (!question) return fail(c, 404, 'Không tìm thấy câu hỏi này.', 'NOT_FOUND');
+    if (before.some((a) => a.questionId === questionId)) {
+      return fail(c, 409, 'Em đã nộp câu này rồi, không sửa được nữa nhé.', 'ALREADY_ANSWERED');
+    }
     if (response.type !== question.type) {
       return fail(c, 400, 'Câu trả lời chưa đúng dạng của câu hỏi.', 'WRONG_RESPONSE_TYPE');
     }
@@ -56,7 +59,7 @@ export function createAttemptRoutes() {
     });
     if (!inserted) return fail(c, 409, 'Em đã nộp câu này rồi, không sửa được nữa nhé.', 'ALREADY_ANSWERED');
 
-    const answers = await repo.listAnswers(attempt.id);
+    const answers = [...before.filter((a) => a.questionId !== questionId), { points }];
     const result: SubmitAnswerResponse = {
       isCorrect,
       correctAnswer: question.answer,

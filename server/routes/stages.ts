@@ -15,11 +15,12 @@ async function resolveStage(c: AppContext) {
   const id = Number(c.req.param('id'));
   if (!isStageId(id)) return { response: fail(c, 404, 'Không tìm thấy chặng này trên bản đồ.', 'NOT_FOUND') };
   const { repo } = c.get('deps');
-  const { progress, stages } = await loadStudentProgress(repo, c.get('student').id);
+  const { progress, stages, inProgress } = await loadStudentProgress(repo, c.get('student').id);
   const summary = stages.find((s) => s.id === id);
   if (!summary) return { response: fail(c, 404, 'Không tìm thấy chặng này trên bản đồ.', 'NOT_FOUND') };
   if (summary.status === 'locked') return { response: fail(c, 403, lockedStageMessage(id), 'STAGE_LOCKED') };
-  return { id, summary, progress: progress.get(id) ?? emptyProgress(id) };
+  const open = inProgress.find((a) => a.stageId === id) ?? null;
+  return { id, summary, open, progress: progress.get(id) ?? emptyProgress(id) };
 }
 
 export async function buildAttemptPayload(c: AppContext, attempt: AttemptRecord, resumed: boolean) {
@@ -57,7 +58,7 @@ export function createStageRoutes() {
     const stage = await resolveStage(c);
     if ('response' in stage) return stage.response;
     const { repo } = c.get('deps');
-    const open = await repo.findInProgressAttempt(c.get('student').id, stage.id);
+    const { open } = stage;
     const answered = open ? (await repo.listAnswers(open.id)).length : 0;
     const body: StageDetailResponse = {
       stage: stage.summary,
@@ -90,7 +91,7 @@ export function createStageRoutes() {
     }
     const { repo, now } = c.get('deps');
     const studentId = c.get('student').id;
-    const open = await repo.findInProgressAttempt(studentId, stage.id);
+    const { open } = stage;
     if (open && !body.data.restart) return c.json(await buildAttemptPayload(c, open, true));
     if (open) await repo.abandonAttempt(open.id);
 

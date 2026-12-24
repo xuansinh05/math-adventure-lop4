@@ -5,6 +5,7 @@ import { Link, useParams } from 'react-router';
 import { getStage } from '../../../shared/stages';
 import { Button, Spinner } from '../../components/ui';
 import { ApiError } from '../../lib/api';
+import { useMe } from '../auth/use-student-auth';
 import { StageActions } from './StageActions';
 import { StageFacts } from './StageFacts';
 import { useStageDetail } from './use-stage';
@@ -22,10 +23,37 @@ function BackToMap() {
   );
 }
 
+interface StageBlockedProps {
+  stageId: number;
+  message: string;
+  locked: boolean;
+  onRetry?: () => void;
+}
+
+function StageBlocked({ stageId, message, locked, onRetry }: StageBlockedProps) {
+  return (
+    <div className="mx-auto flex max-w-xl flex-col items-center gap-4 p-6 text-center">
+      {locked && <Lock className="size-14 text-ink-muted" aria-hidden="true" />}
+      <h1 className="font-display text-2xl font-bold text-ink">
+        {locked ? `Chặng ${stageId} chưa mở khóa` : 'Chưa tải được chặng'}
+      </h1>
+      <p role="alert" className="text-lg text-ink-muted">
+        {message}
+      </p>
+      <div className="flex flex-wrap justify-center gap-3">
+        {onRetry && <Button onClick={onRetry}>Thử lại</Button>}
+        <BackToMap />
+      </div>
+    </div>
+  );
+}
+
 export function StageIntroPage() {
   const stageId = Number(useParams().id);
   const stage = getStage(stageId);
-  const detail = useStageDetail(stageId);
+  const { data: me } = useMe();
+  const lockedOnMap = me?.stages.find((s) => s.id === stageId)?.status === 'locked';
+  const detail = useStageDetail(stageId, Boolean(stage) && !lockedOnMap);
   const [imageFailed, setImageFailed] = useState(false);
 
   if (!stage || (detail.error instanceof ApiError && detail.error.status === 404)) {
@@ -35,6 +63,11 @@ export function StageIntroPage() {
         <BackToMap />
       </div>
     );
+  }
+
+  if (lockedOnMap) {
+    const message = `Em cần hoàn thành Chặng ${stage.id - 1} để mở khóa chặng này nhé.`;
+    return <StageBlocked stageId={stage.id} message={message} locked />;
   }
 
   if (detail.isPending) {
@@ -48,19 +81,12 @@ export function StageIntroPage() {
   if (detail.isError) {
     const locked = detail.error instanceof ApiError && detail.error.code === 'STAGE_LOCKED';
     return (
-      <div className="mx-auto flex max-w-xl flex-col items-center gap-4 p-6 text-center">
-        {locked && <Lock className="size-14 text-ink-muted" aria-hidden="true" />}
-        <h1 className="font-display text-2xl font-bold text-ink">
-          {locked ? `Chặng ${stage.id} chưa mở khóa` : 'Chưa tải được chặng'}
-        </h1>
-        <p role="alert" className="text-lg text-ink-muted">
-          {detail.error.message}
-        </p>
-        <div className="flex flex-wrap justify-center gap-3">
-          {!locked && <Button onClick={() => void detail.refetch()}>Thử lại</Button>}
-          <BackToMap />
-        </div>
-      </div>
+      <StageBlocked
+        stageId={stage.id}
+        message={detail.error.message}
+        locked={locked}
+        onRetry={locked ? undefined : () => void detail.refetch()}
+      />
     );
   }
 
