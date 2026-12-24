@@ -64,7 +64,7 @@ export function gradeQuestion(question: ChallengeQuestion | ReviewExercise, resp
         : r.value === question.answer.value;
     }
     case 'digit_cards':
-      return r.value === question.answer.value;
+      return r.value === question.answer.value || (question.answer.alsoAccept ?? []).includes(r.value as string);
     case 'compare_sign':
       return everyKeyMatches(question.answer.signs, r.signs, strictEqual);
   }
@@ -72,5 +72,14 @@ export function gradeQuestion(question: ChallengeQuestion | ReviewExercise, resp
 
 /** Đổi đáp án của câu hỏi thành câu trả lời đúng (dùng cho kiểm tra nội dung và để hiện đáp án). */
 export function answerToResponse<Q extends Gradable>(question: Q): ResponseFor<Q> {
+  if (question.type === 'digit_cards') return { type: question.type, value: question.answer.value } as ResponseFor<Q>;
   return { type: question.type, ...question.answer } as ResponseFor<Q>;
+}
+
+/** Mọi câu trả lời được chấp nhận là Đúng (đáp án chính và các đáp án thay thế). */
+export function acceptedResponses<Q extends Gradable>(question: Q): ResponseFor<Q>[] {
+  const main = answerToResponse(question);
+  if (question.type !== 'digit_cards') return [main];
+  const extra = (question.answer.alsoAccept ?? []).map((value) => ({ type: question.type, value }) as ResponseFor<Q>);
+  return [main, ...extra];
 }

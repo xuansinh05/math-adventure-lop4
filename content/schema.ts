@@ -149,6 +149,12 @@ function challengeVariant<T extends (typeof QUESTION_TYPES)[number]>(type: T) {
   });
 }
 
+/**
+ * Đáp án `digit_cards` có thể kèm các số khác cũng được chấp nhận (tài liệu gốc ghi
+ * "Hệ thống chấp nhận cả hai kết quả"). Chỉ có trong đáp án, không có trong câu trả lời.
+ */
+const DigitCardsAnswer = z.object({ ...AnswerShapes.digit_cards, alsoAccept: z.array(z.string().regex(/^\d+$/)).optional() });
+
 export const ChallengeQuestionSchema = z
   .discriminatedUnion('type', [
     challengeVariant('single_choice'),
@@ -159,7 +165,7 @@ export const ChallengeQuestionSchema = z
     challengeVariant('classify'),
     challengeVariant('ordering'),
     challengeVariant('fix_error'),
-    challengeVariant('digit_cards'),
+    challengeVariant('digit_cards').extend({ answer: DigitCardsAnswer }),
     challengeVariant('compare_sign'),
   ])
   .superRefine((q, ctx) => {
@@ -205,7 +211,7 @@ export const ReviewExerciseSchema = z
     exerciseVariant('classify'),
     exerciseVariant('ordering'),
     exerciseVariant('fix_error'),
-    exerciseVariant('digit_cards'),
+    exerciseVariant('digit_cards').extend({ answer: DigitCardsAnswer }),
     exerciseVariant('compare_sign'),
   ])
   .superRefine((q, ctx) => checkAnswerReferences(q, ctx));
@@ -273,6 +279,24 @@ export const ReviewTopicSchema = z.object({
   topicId: z.number().int().min(1).max(13),
   title: Text,
   lessons: z.array(ReviewLessonSchema).min(1),
+});
+
+/** content/review/index.json: thư viện 13 chủ đề, kể cả chủ đề chưa có nội dung. */
+export const ReviewIndexSchema = z.object({
+  topics: z
+    .array(
+      z.object({
+        topicId: z.number().int().min(1).max(13),
+        title: Text,
+        /** Bài SGK đầu và cuối của chủ đề, ví dụ Bài 1–6. */
+        firstLesson: z.number().int().min(1).max(73),
+        lastLesson: z.number().int().min(1).max(73),
+        lessonCount: z.number().int().min(1),
+        /** Đã có file topic-NN.json để học sinh làm. */
+        available: z.boolean(),
+      }),
+    )
+    .min(1),
 });
 
 // ---------------------------------------------------------------------------
@@ -347,15 +371,17 @@ function checkAnswerReferences(q: AnyQuestion, ctx: RefineCtx): void {
       break;
     case 'digit_cards': {
       unique(q.cards, 'cards');
-      if (q.answer.value.length !== q.slots) fail('Số chữ số của đáp án phải bằng số ô');
-      const pool = q.cards.map((c) => c.digit);
-      for (const digit of q.answer.value) {
-        const at = pool.indexOf(digit);
-        if (at === -1) {
-          fail(`Không đủ thẻ chữ số ${digit} để tạo đáp án`);
-          break;
+      for (const value of [q.answer.value, ...(q.answer.alsoAccept ?? [])]) {
+        if (value.length !== q.slots) fail('Số chữ số của đáp án phải bằng số ô');
+        const pool = q.cards.map((c) => c.digit);
+        for (const digit of value) {
+          const at = pool.indexOf(digit);
+          if (at === -1) {
+            fail(`Không đủ thẻ chữ số ${digit} để tạo đáp án ${value}`);
+            break;
+          }
+          pool.splice(at, 1);
         }
-        pool.splice(at, 1);
       }
       break;
     }

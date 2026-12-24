@@ -8,6 +8,7 @@ import type {
   QuestionResponseSchema,
   QuestionTypeSchema,
   ReviewExerciseSchema,
+  ReviewIndexSchema,
   ReviewLessonSchema,
   ReviewTopicSchema,
   StageFileSchema,
@@ -67,5 +68,7 @@ export type ReviewExercise = z.infer<typeof ReviewExerciseSchema>;
 export type ReviewExerciseOf<T extends QuestionType> = Extract<ReviewExercise, { type: T }>;
 export type ReviewLesson = z.infer<typeof ReviewLessonSchema>;
 export type ReviewTopic = z.infer<typeof ReviewTopicSchema>;
+export type ReviewIndex = z.infer<typeof ReviewIndexSchema>;
+export type ReviewIndexEntry = ReviewIndex['topics'][number];
 
 export type StageFile = z.infer<typeof StageFileSchema>;

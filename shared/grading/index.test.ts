@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { EXAMPLE_EXERCISE, EXAMPLE_QUESTIONS } from '../../content/examples';
 import type { ChallengeQuestion, ChallengeQuestionOf, QuestionResponse, QuestionType } from '../types';
-import { answerToResponse, gradeQuestion } from './index';
+import { acceptedResponses, answerToResponse, gradeQuestion } from './index';
 
 function example<T extends QuestionType>(type: T): ChallengeQuestionOf<T> {
   const q = EXAMPLE_QUESTIONS.find((item): item is ChallengeQuestionOf<T> => item.type === type);
@@ -20,6 +20,11 @@ describe('gradeQuestion: mọi dạng', () => {
   it.each(EXAMPLE_QUESTIONS.map((q) => [q.type, q] as const))('%s: sai type thì chấm Sai', (_type, q) => {
     const other = EXAMPLE_QUESTIONS.find((item) => item.type !== q.type) as ChallengeQuestion;
     expect(gradeQuestion(q, answerToResponse(other))).toBe(false);
+  });
+
+  it('acceptedResponses của dạng khác chỉ có đáp án chính', () => {
+    const q = example('single_choice');
+    expect(acceptedResponses(q)).toEqual([{ type: 'single_choice', optionId: 'a' }]);
   });
 
   it('chấm được bài tập Ôn luyện', () => {
@@ -151,6 +156,17 @@ describe('fix_error', () => {
 describe('digit_cards', () => {
   const q = example('digit_cards');
   it('số khác', () => expect(gradeQuestion(q, { type: 'digit_cards', value: '4302' })).toBe(false));
+  it('chấp nhận đáp án thay thế', () => {
+    const alt: ChallengeQuestionOf<'digit_cards'> = { ...q, answer: { value: '4320', alsoAccept: ['4302'] } };
+    expect(gradeQuestion(alt, { type: 'digit_cards', value: '4302' })).toBe(true);
+    expect(gradeQuestion(alt, { type: 'digit_cards', value: '3420' })).toBe(false);
+    expect(acceptedResponses(alt)).toEqual([
+      { type: 'digit_cards', value: '4320' },
+      { type: 'digit_cards', value: '4302' },
+    ]);
+    expect(answerToResponse(alt)).toEqual({ type: 'digit_cards', value: '4320' });
+    expect(acceptedResponses(q)).toEqual([{ type: 'digit_cards', value: '4320' }]);
+  });
   it('thiếu value', () => expect(gradeQuestion(q, raw({ type: 'digit_cards' }))).toBe(false));
 });
 
