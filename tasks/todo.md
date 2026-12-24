@@ -37,18 +37,18 @@ Mỗi việc D là một phần (hoặc toàn bộ) của các việc T bên dư
 **Kiểm tra:** `npm test`, `npm run content:check`.
 
 ### D5: Đăng nhập học sinh (→ T14, T15)
-- [ ] Người mới nhận Mã thám hiểm; người cũ nhập mã thì khôi phục được; trùng tên có hai hồ sơ; khóa 5 phút sau 5 lần sai
-- [ ] Màn hình chào mừng giống `login_screen.jpg`, dùng tốt ở 375px
+- [x] Người mới nhận Mã thám hiểm; người cũ nhập mã thì khôi phục được; trùng tên có hai hồ sơ; khóa 5 phút sau 5 lần sai
+- [x] Màn hình chào mừng giống `login_screen.jpg`, dùng tốt ở 375px
 **Kiểm tra:** test API; thử trên trình duyệt giả lập iPhone.
 
 ### D6: Layout, bản đồ, giới thiệu chặng (→ T17, T18, T19)
-- [ ] Thanh điều hướng 5 mục (dưới đáy trên điện thoại); bản đồ 11 chặng với 3 trạng thái và sao; chặng chưa có nội dung hiện nhãn "Sắp mở"
-- [ ] Màn hình giới thiệu chặng có nút Bắt đầu / Làm lại / Làm tiếp
+- [x] Thanh điều hướng 5 mục (dưới đáy trên điện thoại); bản đồ 11 chặng với 3 trạng thái và sao; chặng chưa có nội dung hiện nhãn "Sắp mở"
+- [x] Màn hình giới thiệu chặng có nút Bắt đầu / Làm lại / Làm tiếp
 **Kiểm tra:** xem ở 375px và 1440px; bấm thử bằng bàn phím.
 
 ### D7: API lượt làm (→ T20, T21)
-- [ ] Bắt đầu hoặc làm tiếp lượt, trả câu hỏi không kèm đáp án; nộp từng câu, chấm ở máy chủ; kết thúc lượt tính sao 10/20/28, XP theo lượt tốt nhất, mở khóa ở 20 câu, huy hiệu
-- [ ] Test chứng minh không lộ đáp án và không nộp lại được
+- [x] Bắt đầu hoặc làm tiếp lượt, trả câu hỏi không kèm đáp án; nộp từng câu, chấm ở máy chủ; kết thúc lượt tính sao 10/20/28, XP theo lượt tốt nhất, mở khóa ở 20 câu, huy hiệu
+- [x] Test chứng minh không lộ đáp án và không nộp lại được
 **Kiểm tra:** test API, unit test `shared/rules`.
 
 ### D8: Màn hình làm bài và kết quả (→ T22–T25, một phần T26)
